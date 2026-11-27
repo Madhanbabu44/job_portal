@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://job-portal-api-7c8t.onrender.com/api/:path*"
+    }
+  ]
+}

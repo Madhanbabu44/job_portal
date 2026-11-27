@@ -54,6 +54,12 @@ npm run dev
 
 Open the Vite URL printed in the terminal (normally `http://localhost:5173`). The Vite/React app starts separately from the API.
 
+## Deploy with Vercel and Render
+
+Set the Vercel project root directory to `jobportal_frontend`. Its `vercel.json` rewrites `/api/*` requests to the Render API, keeping API calls and session cookies same-origin in the browser. Keep `VITE_API_BASE_URL=/api`; `VITE_API_PROXY_TARGET` is only for local Vite development.
+
+On Render, set `CLIENT_URL` to the exact deployed Vercel origin, including `https://` and excluding any path or trailing slash. Redeploy Vercel after changing `vercel.json`, and verify the API at `https://<your-render-service>.onrender.com/api/health`.
+
 ## Tests
 
 The integration test creates and drops its database. Use only a disposable MongoDB database with a name ending in `_test`:
