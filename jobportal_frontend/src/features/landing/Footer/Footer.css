@@ -1,0 +1,69 @@
+.footer { background: var(--surface); border-top: 1px solid var(--line); padding-top: 3rem; }
+.footer-grid { display: grid; grid-template-columns: 1.5fr repeat(3, 1fr); gap: 2rem; }
+.footer h4 { margin-bottom: 0.7rem; }
+.footer li { margin-bottom: 0.4rem; color: var(--muted); }
+.footer li a:hover { color: var(--brand); }
+.copyright { padding: 2rem 0; }
+@media (max-width: 900px) { .footer-grid { grid-template-columns: 1fr; } }
+
+/* Footer columns */
+.footer-grid > div {
+    transition:
+        transform 0.4s ease,
+        opacity 0.4s ease;
+}
+
+/* Footer links */
+.footer ul li a {
+    display: inline-block;
+    position: relative;
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+.footer ul li a:hover {
+    transform: translateX(7px);
+    color: var(--primary, #2563eb);
+}
+
+/* Underline animation */
+.footer ul li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    width: 0;
+    height: 2px;
+    background: currentColor;
+    transition: width 0.35s ease;
+}
+
+.footer ul li a:hover::after {
+    width: 100%;
+}
+
+/* Logo hover */
+.footer .logo {
+    display: inline-block;
+    transition: transform 0.35s ease;
+}
+
+.footer .logo:hover {
+    transform: translateY(-4px);
+}
+
+/* Copyright */
+.footer .copyright {
+    transition: opacity 0.5s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .footer-grid > div,
+    .footer ul li a,
+    .footer ul li a::after,
+    .footer .logo {
+        transition: none !important;
+    }
+}

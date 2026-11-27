@@ -1,0 +1,16 @@
+.c-bell-wrap { position: relative; }
+.c-bell { position: relative; width: 40px; height: 40px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-size: 1.15rem; cursor: pointer; }
+.c-bell-dot { position: absolute; top: -7px; right: -7px; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 99px; background: #f04438; color: #fff; font: 700 0.72rem "Figtree", sans-serif; display: grid; place-items: center; }
+.c-notif { position: absolute; right: 0; top: calc(100% + 10px); width: min(390px, 92vw); background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2); z-index: 30; overflow: hidden; }
+.c-notif-head { display: flex; justify-content: space-between; align-items: center; padding: 0.8rem 1rem; border-bottom: 1px solid var(--line); }
+.c-notif-head .link-btn:disabled { opacity: 0.4; cursor: default; }
+.c-notif-list { max-height: 340px; overflow: auto; }
+.c-notif-item { display: flex; gap: 0.7rem; width: 100%; text-align: left; padding: 0.8rem 1rem; border: 0; border-bottom: 1px solid var(--line); background: none; color: var(--ink); font: inherit; cursor: pointer; }
+.c-notif-item:hover { background: var(--alt); }
+.c-notif-item.unread { background: color-mix(in srgb, var(--brand) 9%, transparent); }
+.c-notif-icon { font-size: 1.3rem; }
+.c-notif-item small { display: block; color: var(--muted); margin-top: 0.15rem; }
+.c-notif-empty { padding: 1.5rem 1rem; text-align: center; }
+.c-notif-demo { padding: 0.8rem 1rem; background: var(--bg); font-size: 0.85rem; }
+.c-notif-demo > div { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
+@media (max-width: 760px) { .c-notif { position: fixed; left: 4vw; right: 4vw; top: 72px; width: auto; } }

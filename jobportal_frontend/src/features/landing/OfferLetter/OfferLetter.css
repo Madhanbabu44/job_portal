@@ -1,0 +1,6 @@
+.offer { background: var(--surface); border: 2px solid var(--ink); border-radius: 16px; padding: 1.6rem; box-shadow: 8px 8px 0 var(--sun); transform: rotate(1.5deg); }
+.offer h3 { font-size: 1.5rem; margin: 0.3rem 0 0.5rem; }
+.offer-row { display: flex; justify-content: space-between; margin-top: 1rem; }
+.offer-bar { height: 8px; background: var(--alt); border-radius: 99px; margin-top: 0.4rem; overflow: hidden; }
+.offer-bar i { display: block; height: 100%; background: var(--brand); }
+@media (max-width: 560px) { .offer { transform: none; } }

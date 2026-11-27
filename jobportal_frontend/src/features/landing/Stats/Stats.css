@@ -1,0 +1,5 @@
+.stats { background: var(--ink); color: var(--bg); }
+.stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; padding: 2rem 0; text-align: center; }
+.stats strong { display: block; font: 800 2rem "Bricolage Grotesque", sans-serif; }
+.stats span { opacity: 0.75; font-size: 0.95rem; }
+@media (max-width: 900px) { .stats-grid { grid-template-columns: 1fr 1fr; } }

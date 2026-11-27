@@ -1,0 +1,4 @@
+.c-coinfo { display: flex; flex-direction: column; gap: 0.9rem; }
+.c-coinfo-top { display: flex; align-items: center; gap: 0.9rem; }
+.c-coinfo h3 { margin: 0; }
+.c-coinfo-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }

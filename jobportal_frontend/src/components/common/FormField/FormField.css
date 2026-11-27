@@ -1,0 +1,10 @@
+.field { display: flex; flex-direction: column; gap: 0.3rem; }
+.field label { font-weight: 600; font-size: 0.9rem; }
+.field-box { position: relative; display: flex; }
+.field-box input, .field-box textarea { flex: 1; min-width: 0; padding: 0.7rem 0.9rem; border: 1.5px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--ink); font: inherit; }
+.field-box textarea { resize: vertical; }
+.field-box input.pw { padding-right: 4.2rem; }
+.field-box input:focus, .field-box textarea:focus { outline: none; border-color: var(--brand); box-shadow: 0 0 0 3px color-mix(in srgb, var(--brand) 25%, transparent); }
+.has-error input { border-color: #f04438; }
+.field-error { color: #f04438; font-size: 0.85rem; }
+.field-toggle { position: absolute; right: 0.6rem; top: 50%; transform: translateY(-50%); background: none; border: 0; color: var(--brand); font: 600 0.85rem "Figtree", sans-serif; cursor: pointer; }

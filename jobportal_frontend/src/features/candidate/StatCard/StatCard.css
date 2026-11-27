@@ -1,0 +1,4 @@
+.c-stat { display: flex; gap: 0.9rem; align-items: center; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 1.1rem; }
+.c-stat-icon { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 12px; background: var(--alt); font-size: 1.4rem; }
+.c-stat strong { display: block; font: 800 1.7rem "Bricolage Grotesque", sans-serif; line-height: 1.1; }
+.c-stat p { color: var(--muted); font-size: 0.9rem; }

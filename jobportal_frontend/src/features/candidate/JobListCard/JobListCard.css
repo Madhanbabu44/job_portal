@@ -1,0 +1,22 @@
+.c-job { display: flex; gap: 1rem; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 1.2rem; transition: border-color 0.15s; }
+.c-job:hover { border-color: var(--brand); }
+.c-job-logo { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 12px; color: #fff; font: 800 1.3rem "Bricolage Grotesque", sans-serif; flex: none; }
+.c-job-body { flex: 1; min-width: 0; }
+.c-job-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; }
+.c-job-title { background: none; border: 0; padding: 0; color: var(--ink); font: 800 1.15rem "Bricolage Grotesque", sans-serif; cursor: pointer; text-align: left; }
+.c-job-title:hover { color: var(--brand); }
+.c-job-foot { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.8rem; margin-top: 1rem; }
+.c-job-actions { display: flex; align-items: center; gap: 0.5rem; }
+.c-icon-btn { 
+    width: 30px; 
+    height: 30px; 
+    border-radius: 10px; 
+    border: 1.5px solid var(--line); 
+    background: var(--surface); 
+    color: var(--ink); 
+    font-size: 1.2rem; 
+    background-color: #ff9100;
+    cursor: pointer; 
+}
+.c-icon-btn[aria-pressed="true"] { color: #f79009; border-color: #f79009; }
+@media (max-width: 560px) { .c-job { flex-direction: column; } .c-job-top { flex-direction: column; } }

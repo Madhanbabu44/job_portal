@@ -1,0 +1,11 @@
+.c-topbar { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between; height: 64px; padding: 0 1.5rem; background: color-mix(in srgb, var(--surface) 88%, transparent); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+.c-top-left, .c-top-right { display: flex; align-items: center; gap: 0.8rem; }
+.c-top-right { margin-left: auto; }
+.c-menu-btn, .c-top-logo { display: none; }
+.c-menu-btn { width: 40px; height: 40px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-size: 1.2rem; cursor: pointer; }
+.c-user-name { font-weight: 600; }
+@media (max-width: 900px) {
+  .c-topbar { padding: 0 1rem; }
+  .c-menu-btn, .c-top-logo { display: block; }
+}
+@media (max-width: 560px) { .c-user-name { display: none; } }

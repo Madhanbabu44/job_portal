@@ -1,0 +1,4 @@
+.auth-row { display: flex; justify-content: space-between; align-items: center; font-size: 0.9rem; }
+.auth-row a { color: var(--brand); font-weight: 600; }
+.check { display: flex; align-items: center; gap: 0.4rem; cursor: pointer; }
+.auth-hint { padding: 0.6rem 0.8rem; border-radius: 10px; background: var(--alt); font-size: 0.9rem; }

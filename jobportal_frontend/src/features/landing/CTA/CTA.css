@@ -1,0 +1,75 @@
+.cta { background: var(--brand); color: var(--brand-ink); text-align: center; padding: 4.5rem 0; }
+.cta h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 800; }
+.cta p { margin: 0.8rem 0 1.6rem; opacity: 0.9; }
+
+.cta {
+    position: relative;
+    overflow: hidden;
+}
+
+/* Heading */
+.cta h2 {
+    transition: transform 0.5s ease;
+}
+
+/* Description */
+.cta p {
+    transition: transform 0.5s ease;
+}
+
+/* Button wrapper */
+.cta-button {
+    display: inline-block;
+    position: relative;
+}
+
+/* Button hover */
+.cta-button button {
+    position: relative;
+    overflow: hidden;
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+/* Lift effect */
+.cta-button button:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Shine effect */
+.cta-button button::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(
+        110deg,
+        transparent,
+        rgba(255, 255, 255, 0.5),
+        transparent
+    );
+    transform: skewX(-20deg);
+    transition: left 0.7s ease;
+    pointer-events: none;
+}
+
+.cta-button button:hover::before {
+    left: 150%;
+}
+
+/* Button click */
+.cta-button button:active {
+    transform: scale(0.96);
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .cta-button button,
+    .cta-button button::before {
+        transition: none !important;
+    }
+}

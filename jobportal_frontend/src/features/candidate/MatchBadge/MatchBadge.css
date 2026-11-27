@@ -1,0 +1,6 @@
+.c-match { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.2rem 0.7rem; border-radius: 99px; font-size: 0.82rem; font-weight: 700; white-space: nowrap; background: var(--alt); }
+.c-match::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--muted); }
+.c-match-high { background: color-mix(in srgb, #12b76a 20%, transparent); }
+.c-match-high::before { background: #12b76a; }
+.c-match-mid { background: color-mix(in srgb, #f79009 20%, transparent); }
+.c-match-mid::before { background: #f79009; }

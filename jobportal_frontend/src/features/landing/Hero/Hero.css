@@ -1,0 +1,7 @@
+.hero { padding: 5rem 0 4rem; }
+.hero-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 3rem; align-items: center; }
+.hero h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 800; letter-spacing: -0.02em; }
+.lead { font-size: 1.15rem; color: var(--muted); margin: 1.2rem 0 1.8rem; max-width: 52ch; }
+.search { display: flex; gap: 0.6rem; flex-wrap: wrap; background: var(--surface); padding: 0.6rem; border-radius: 14px; border: 1px solid var(--line); }
+.search input, .search select { flex: 1 1 160px; padding: 0.7rem 0.9rem; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--ink); font: inherit; }
+@media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; } }

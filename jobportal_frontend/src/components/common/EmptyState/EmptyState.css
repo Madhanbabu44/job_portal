@@ -1,0 +1,2 @@
+.c-empty { display: flex; flex-direction: column; align-items: center; gap: 0.6rem; text-align: center; padding: 3rem 1rem; background: var(--surface); border: 1px dashed var(--line); border-radius: 14px; }
+.c-empty > span { font-size: 2.4rem; }

@@ -1,0 +1,171 @@
+.hr-page {
+  display: grid;
+  gap: 1.5rem;
+}
+.hr-page-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.hr-page-head h1 {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 800;
+}
+.hr-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 1.4rem;
+  box-shadow: var(--shadow-sm);
+}
+.hr-kpis {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+.hr-kpi {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+.hr-kpi strong {
+  font-size: 1.8rem;
+  font-family: "Bricolage Grotesque", sans-serif;
+}
+.hr-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+.hr-jobs-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 1.3rem;
+  align-items: start;
+}
+.hr-section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.hr-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+.hr-list-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+.hr-job-item {
+  padding: 0.95rem;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  display: grid;
+  gap: 0.7rem;
+}
+.hr-job-actions,
+.hr-job-meta,
+.hr-chips {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+.hr-job-meta {
+  justify-content: space-between;
+}
+.hr-form {
+  display: grid;
+  gap: 1rem;
+}
+.hr-company-form {
+  max-width: 780px;
+}
+.hr-form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+.hr-select-group {
+  display: grid;
+  gap: 0.35rem;
+}
+.hr-select-group label {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.hr-select-group select,
+.hr-select-group textarea,
+.hr-status-select {
+  padding: 0.65rem 0.85rem;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink);
+  font: inherit;
+}
+.hr-select-group select:focus,
+.hr-select-group textarea:focus,
+.hr-status-select:focus {
+  outline: none;
+  border-color: var(--brand);
+}
+.hr-subhead {
+  margin-top: 0.4rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--line);
+}
+.hr-filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.hr-pill {
+  padding: 0.45rem 0.9rem;
+  border-radius: 99px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.hr-pill.active {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: var(--brand-ink);
+}
+.hr-applicant-card {
+  display: grid;
+  gap: 0.75rem;
+}
+.hr-applicant-note {
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+.hr-status {
+  padding: 0.25rem 0.75rem;
+  border-radius: 99px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  background: var(--alt);
+}
+@media (max-width: 900px) {
+  .hr-kpis {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .hr-grid-2,
+  .hr-jobs-grid,
+  .hr-form-row {
+    grid-template-columns: 1fr;
+  }
+}

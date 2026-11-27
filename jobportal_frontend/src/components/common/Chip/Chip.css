@@ -1,0 +1,5 @@
+.chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+.chip { padding: 0.2rem 0.7rem; border-radius: 999px; background: var(--alt); font: 400 0.85rem "Figtree", sans-serif; color: var(--ink); border: 1px solid transparent; }
+.chip-accent { background: var(--sun); color: var(--sun-ink); font-weight: 600; }
+button.chip { border-color: var(--line); cursor: pointer; }
+button.chip:hover { border-color: var(--brand); }

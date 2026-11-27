@@ -1,0 +1,7 @@
+.c-searchwrap { margin-bottom: 1rem; }
+.c-searchbar { position: relative; display: flex; flex-wrap: wrap; gap: 0.6rem; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 0.6rem; box-shadow: var(--shadow-sm); }
+.c-searchbar > input { flex: 1 1 220px; padding: 0.8rem 2.2rem 0.8rem 1rem; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--ink); font: inherit; }
+.c-searchbar > input:focus { outline: none; border-color: var(--brand); }
+.c-search-clear { border: 1px solid var(--line); background: var(--bg); color: var(--muted); border-radius: 10px; width: 38px; font-size: 1.15rem; cursor: pointer; display: grid; place-items: center; }
+.c-search-clear:hover { color: var(--ink); border-color: var(--brand); }
+.c-sel-locs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.7rem; }

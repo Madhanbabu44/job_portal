@@ -1,0 +1,8 @@
+.c-completeness-top { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+.c-completeness h3 { margin: 0; }
+.c-ring { flex: none; width: 84px; height: 84px; border-radius: 50%; background: conic-gradient(var(--brand) calc(var(--p) * 1%), var(--alt) 0); display: grid; place-items: center; }
+.c-ring span { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%; background: var(--surface); font: 800 1.2rem "Bricolage Grotesque", sans-serif; }
+.c-todo { margin-bottom: 1rem; }
+.c-todo li { padding: 0.15rem 0; font-size: 0.9rem; color: var(--muted); }
+.c-todo li.done { color: var(--ink); }
+.c-completeness .btn { width: 100%; }

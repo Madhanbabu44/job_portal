@@ -1,0 +1,12 @@
+.c-filters { position: sticky; top: 84px; }
+.c-filters-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.8rem; }
+.c-filters-head h3 { margin: 0; }
+.c-fgroup { margin-bottom: 1.2rem; }
+.c-fgroup h4 { font-size: 0.95rem; margin-bottom: 0.5rem; }
+.c-fgroup .check { padding: 0.15rem 0; }
+.c-range { width: 100%; accent-color: var(--brand); }
+.c-pills { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.c-pill { padding: 0.2rem 0.65rem; border-radius: 99px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); font: 500 0.85rem "Figtree", sans-serif; cursor: pointer; }
+.c-pill:hover { border-color: var(--brand); }
+.c-pill[aria-pressed="true"] { background: var(--sun); color: var(--sun-ink); border-color: var(--ink); }
+.c-filters > .btn { width: 100%; }

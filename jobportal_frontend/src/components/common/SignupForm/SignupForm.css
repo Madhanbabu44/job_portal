@@ -1,0 +1,3 @@
+.role-toggle { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
+.role-btn { padding: 0.6rem; border-radius: 10px; border: 1.5px solid var(--line); background: var(--bg); color: var(--ink); font: 600 0.95rem "Figtree", sans-serif; cursor: pointer; }
+.role-btn[aria-pressed="true"] { border-color: var(--ink); background: var(--sun); color: var(--sun-ink); }

@@ -1,0 +1,122 @@
+import { hoursAgo } from "../../utils/time";
+
+export const INITIAL_FOLLOWED = [1, 2]; // Zoho, Freshworks
+
+export const INITIAL_NOTIFICATIONS = [
+  {
+    id: 1,
+    kind: "status",
+    text: "Zoho moved your application for Junior Frontend Developer to Interview",
+    to: "/candidate/applications",
+    at: hoursAgo(3),
+    read: false,
+  },
+  {
+    id: 2,
+    kind: "info",
+    text: "Add a profile photo and complete your profile to get better matches",
+    to: "/candidate/profile",
+    at: hoursAgo(26),
+    read: false,
+  },
+];
+
+export const INITIAL_POSTS = [
+  {
+    id: 1,
+    author: { name: "Priya S.", kind: "candidate" },
+    company: "Zoho",
+    role: "Junior Frontend Developer",
+    outcome: "Selected",
+    difficulty: "Medium",
+    title: "My Zoho frontend interview: 3 rounds explained",
+    body: "Round 1 was an online test with JavaScript output questions and basic logic.\nRound 2 was a machine test where I built a small responsive page with a working filter.\nRound 3 was a technical plus HR chat about my React project. Know your own project deeply.",
+    at: hoursAgo(20),
+    likes: 24,
+    likedByMe: false,
+    comments: [
+      {
+        id: 11,
+        author: { name: "Karthik R.", kind: "candidate" },
+        text: "Thanks! Was the machine test time limited?",
+        at: hoursAgo(18),
+      },
+      {
+        id: 12,
+        author: { name: "Priya S.", kind: "candidate" },
+        text: "Yes, 90 minutes. Get a working page first, then polish.",
+        at: hoursAgo(17),
+      },
+    ],
+  },
+  {
+    id: 2,
+    author: { name: "Zoho Careers", kind: "company" },
+    company: "Zoho",
+    role: "Fresher hiring",
+    outcome: "Tips",
+    difficulty: "Medium",
+    title: "What we look for in fresher interviews",
+    body: "We care more about how you think than what you memorised.\nBring one project you built yourself and be ready to explain every decision.\nIt is fine to say you do not know something, then reason it out loud.",
+    at: hoursAgo(48),
+    likes: 57,
+    likedByMe: false,
+    comments: [
+      {
+        id: 21,
+        author: { name: "Divya M.", kind: "candidate" },
+        text: "Very helpful. Do you ask DSA questions?",
+        at: hoursAgo(40),
+      },
+    ],
+  },
+  {
+    id: 3,
+    author: { name: "Karthik R.", kind: "candidate" },
+    company: "Freshworks",
+    role: "Trainee Full Stack Engineer",
+    outcome: "Selected",
+    difficulty: "Hard",
+    title: "Freshworks trainee interview: API design and SQL",
+    body: "They asked me to design a simple REST API for a todo app and explain status codes.\nThen a SQL round with joins and group by on a sample table.\nThe HR round was relaxed. Be honest about what you have not learned yet.",
+    at: hoursAgo(72),
+    likes: 31,
+    likedByMe: false,
+    comments: [],
+  },
+  {
+    id: 4,
+    author: { name: "Divya M.", kind: "candidate" },
+    company: "TCS",
+    role: "Graduate Engineer Trainee",
+    outcome: "Not selected",
+    difficulty: "Easy",
+    title: "I did not get selected at TCS. Here is what I learned",
+    body: "I cleared the aptitude test but struggled in the technical round because I could not explain my own project.\nNext time I will practise explaining every module and the database design out loud.",
+    at: hoursAgo(96),
+    likes: 18,
+    likedByMe: false,
+    comments: [
+      {
+        id: 41,
+        author: { name: "Priya S.", kind: "candidate" },
+        text: "Thanks for sharing this. It happens to everyone, keep going!",
+        at: hoursAgo(90),
+      },
+    ],
+  },
+  {
+    id: 5,
+    author: { name: "Razorpay Hiring Team", kind: "company" },
+    company: "Razorpay",
+    role: "Backend Developer Trainee",
+    outcome: "Tips",
+    difficulty: "Hard",
+    title: "How to prepare for our backend trainee interview",
+    body: "Revise Node.js basics, REST design, authentication and SQL joins.\nWe often ask you to debug a small piece of code, so practise reading code written by others.",
+    at: hoursAgo(120),
+    likes: 42,
+    likedByMe: false,
+    comments: [],
+  },
+];

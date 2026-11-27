@@ -1,0 +1,7 @@
+.c-company { display: flex; flex-direction: column; gap: 1rem; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 1.2rem; }
+.c-company:hover { border-color: var(--brand); }
+.c-company-top { display: flex; gap: 0.9rem; align-items: center; }
+.c-company h3 { font-size: 1.15rem; }
+.c-company h3 a:hover { color: var(--brand); }
+.c-company-meta { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; color: var(--muted); font-size: 0.9rem; }
+.c-company-actions { display: flex; gap: 0.5rem; margin-top: auto; }

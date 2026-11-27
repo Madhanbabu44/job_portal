@@ -1,0 +1,183 @@
+const BASE_PERKS = ["Health insurance", "Paid training", "Learning budget"];
+
+export const COMPANIES = [
+  {
+    id: 1,
+    name: "Zoho",
+    color: "#1d3fe0",
+    industry: "Software and SaaS",
+    size: "10,000+ employees",
+    hq: "Chennai",
+    rating: 4.4,
+    about:
+      "Zoho builds business software for sales, finance, HR and collaboration, and has a strong culture of training freshers.",
+    perks: [...BASE_PERKS, "In-house learning programs"],
+    hr: {
+      name: "Kavitha R",
+      email: "hr@zoho.example",
+      phone: "+91 90000 00001",
+    },
+  },
+  {
+    id: 2,
+    name: "Freshworks",
+    color: "#0e9f6e",
+    industry: "Customer software",
+    size: "5,000+ employees",
+    hq: "Chennai",
+    rating: 4.3,
+    about:
+      "Freshworks makes easy-to-use customer support and sales software for growing businesses.",
+    perks: [...BASE_PERKS, "Flexible work hours"],
+    hr: {
+      name: "Arun K",
+      email: "hr@freshworks.example",
+      phone: "+91 90000 00002",
+    },
+  },
+  {
+    id: 3,
+    name: "Infosys",
+    color: "#7c3aed",
+    industry: "IT services",
+    size: "300,000+ employees",
+    hq: "Bengaluru",
+    rating: 4.0,
+    about:
+      "Infosys is a global IT services company with a large fresher training program and client projects.",
+    perks: [...BASE_PERKS, "Campus-style training centre"],
+    hr: {
+      name: "Meena S",
+      email: "hr@infosys.example",
+      phone: "+91 90000 00003",
+    },
+  },
+  {
+    id: 4,
+    name: "Kissflow",
+    color: "#e0561d",
+    industry: "Workflow software",
+    size: "500+ employees",
+    hq: "Chennai",
+    rating: 4.2,
+    about:
+      "Kissflow builds no-code workflow and process automation software used by teams worldwide.",
+    perks: [...BASE_PERKS, "Remote friendly"],
+    hr: {
+      name: "Rahul P",
+      email: "hr@kissflow.example",
+      phone: "+91 90000 00004",
+    },
+  },
+  {
+    id: 5,
+    name: "Razorpay",
+    color: "#0b7285",
+    industry: "Fintech",
+    size: "3,000+ employees",
+    hq: "Bengaluru",
+    rating: 4.2,
+    about:
+      "Razorpay provides payment and banking tools for businesses across India.",
+    perks: [...BASE_PERKS, "Stock options for top performers"],
+    hr: {
+      name: "Divya N",
+      email: "hr@razorpay.example",
+      phone: "+91 90000 00005",
+    },
+  },
+  {
+    id: 6,
+    name: "TCS",
+    color: "#b42318",
+    industry: "IT services",
+    size: "600,000+ employees",
+    hq: "Mumbai",
+    rating: 4.0,
+    about:
+      "TCS runs one of the largest fresher hiring programs in India, with paid training and project allocation.",
+    perks: [...BASE_PERKS, "Structured career path"],
+    hr: { name: "Suresh M", email: "hr@tcs.example", phone: "+91 90000 00006" },
+  },
+  {
+    id: 7,
+    name: "Zeta",
+    color: "#0e7490",
+    industry: "Fintech",
+    size: "1,000+ employees",
+    hq: "Bengaluru",
+    rating: 4.1,
+    about:
+      "Zeta builds modern banking and payments technology for banks and fintechs.",
+    perks: [...BASE_PERKS, "Remote first culture"],
+    hr: { name: "Anita V", email: "hr@zeta.example", phone: "+91 90000 00007" },
+  },
+  {
+    id: 8,
+    name: "Amazon",
+    color: "#c2410c",
+    industry: "E-commerce and cloud",
+    size: "1,000,000+ employees",
+    hq: "Hyderabad (India office)",
+    rating: 4.1,
+    about:
+      "Amazon operates e-commerce, cloud and devices businesses, hiring freshers for support and engineering roles.",
+    perks: [...BASE_PERKS, "Employee stock plan"],
+    hr: {
+      name: "Vikram T",
+      email: "hr@amazon.example",
+      phone: "+91 90000 00008",
+    },
+  },
+  {
+    id: 9,
+    name: "Chargebee",
+    color: "#4f46e5",
+    industry: "Subscription billing",
+    size: "1,000+ employees",
+    hq: "Chennai",
+    rating: 4.2,
+    about:
+      "Chargebee helps subscription businesses manage billing, revenue and customer lifecycle.",
+    perks: [...BASE_PERKS, "Hybrid work"],
+    hr: {
+      name: "Lakshmi G",
+      email: "hr@chargebee.example",
+      phone: "+91 90000 00009",
+    },
+  },
+  {
+    id: 10,
+    name: "Cognizant",
+    color: "#1d4ed8",
+    industry: "IT services",
+    size: "300,000+ employees",
+    hq: "Chennai (India office)",
+    rating: 3.9,
+    about:
+      "Cognizant delivers technology and consulting services, with large fresher batches every year.",
+    perks: [...BASE_PERKS, "Certification support"],
+    hr: {
+      name: "Naveen B",
+      email: "hr@cognizant.example",
+      phone: "+91 90000 00010",
+    },
+  },
+  {
+    id: 11,
+    name: "Swiggy",
+    color: "#ea580c",
+    industry: "Food and quick commerce",
+    size: "5,000+ employees",
+    hq: "Bengaluru",
+    rating: 4.0,
+    about:
+      "Swiggy runs food delivery and quick commerce, with engineering teams building high-traffic apps.",
+    perks: [...BASE_PERKS, "Meal and delivery credits"],
+    hr: {
+      name: "Pooja J",
+      email: "hr@swiggy.example",
+      phone: "+91 90000 00011",
+    },
+  },
+];

@@ -1,0 +1,17 @@
+.c-post { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 1.3rem; }
+.c-post-head { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 0.8rem; }
+.c-post-head p { font-size: 0.85rem; }
+.c-badge-co { margin-left: 0.5rem; padding: 0.1rem 0.5rem; border-radius: 99px; background: var(--brand); color: var(--brand-ink); font-size: 0.72rem; font-weight: 700; }
+.c-post h3 { font-size: 1.25rem; }
+.c-post-chips { margin: 0.7rem 0 1rem; align-items: center; }
+.c-post-body { display: flex; flex-direction: column; gap: 0.6rem; }
+.c-outcome { padding: 0.2rem 0.7rem; border-radius: 99px; font-size: 0.85rem; font-weight: 700; background: var(--alt); }
+.c-outcome-Selected { background: color-mix(in srgb, #12b76a 24%, transparent); }
+.c-outcome-Notselected { background: color-mix(in srgb, #f04438 20%, transparent); }
+.c-outcome-Waiting { background: color-mix(in srgb, #f79009 24%, transparent); }
+.c-outcome-Tips { background: color-mix(in srgb, #2e90fa 22%, transparent); }
+.c-post-foot { display: flex; gap: 0.6rem; margin-top: 1.1rem; }
+.c-react { padding: 0.4rem 0.9rem; border-radius: 99px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); font: 600 0.9rem "Figtree", sans-serif; cursor: pointer; }
+.c-react:hover { border-color: var(--brand); }
+.c-react[aria-pressed="true"] { background: var(--sun); color: var(--sun-ink); border-color: var(--ink); }
+.c-react[aria-expanded="true"] { border-color: var(--brand); }

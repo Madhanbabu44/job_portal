@@ -1,0 +1,12 @@
+.jobs-grid { grid-template-columns: repeat(3, 1fr); }
+.jobs-more { text-align: center; margin-top: 2rem; }
+.jobs-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.8rem; margin-bottom: 1.5rem; }
+.jobs-type-pills { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.jobs-pill { padding: 0.45rem 0.95rem; border-radius: 99px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: background-color 0.2s, border-color 0.2s, color 0.2s; }
+.jobs-pill:hover { border-color: var(--brand); }
+.jobs-pill.active { background: var(--brand); border-color: var(--brand); color: var(--brand-ink); }
+.jobs-active-meta { display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap; }
+.jobs-clear-btn { background: none; border: 0; color: var(--brand); font: inherit; font-weight: 600; cursor: pointer; text-decoration: underline; }
+.jobs-empty { text-align: center; padding: 2.5rem 1rem; background: var(--surface); border: 1px dashed var(--line); border-radius: 14px; display: grid; gap: 0.9rem; justify-items: center; }
+@media (max-width: 900px) { .jobs-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .jobs-grid { grid-template-columns: 1fr; } }

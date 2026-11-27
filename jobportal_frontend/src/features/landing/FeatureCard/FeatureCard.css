@@ -1,0 +1,4 @@
+.feature-card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 1.5rem; }
+.feature-icon { font-size: 1.8rem; }
+.feature-card h3 { margin: 0.7rem 0 0.4rem; font-size: 1.2rem; }
+.feature-card p { color: var(--muted); }
