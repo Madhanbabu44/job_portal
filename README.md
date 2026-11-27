@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Job Portal
 
 This project contains a Vite/React frontend in `jobportal_frontend` and a JavaScript/Node.js/Express API in `jobportal_backend`. The API stores data in MongoDB. MongoDB Compass is a GUI client for that database; it is not a replacement for MongoDB Server.
@@ -45,3 +46,7 @@ npm run dev
 Open the local Vite URL printed by the command, normally [http://localhost:5173](http://localhost:5173).
 
 For backend integration-test instructions and API routes, see [jobportal_backend/README.md](./jobportal_backend/README.md).
+=======
+# job_portal
+This is Freshers Job Portal
+>>>>>>> 496ecf5a9ea5d3461ba0da82172e45b9b4945e02
