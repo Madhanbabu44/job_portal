@@ -25,16 +25,25 @@ const models_1 = require("./models");
 const env_1 = require("./config/env");
 const auth_2 = require("./middleware/auth");
 const realtime_1 = require("./services/realtime");
+const allowedOrigins = new Set(env_1.env.ALLOWED_ORIGINS);
+function isAllowedOrigin(origin) {
+    if (!origin)
+        return true;
+    return allowedOrigins.has(origin.replace(/\/+$/, ""));
+}
 exports.app = (0, express_1.default)();
 exports.app.disable("x-powered-by");
 exports.app.use((0, helmet_1.default)());
-exports.app.use((0, cors_1.default)({ origin: env_1.env.CLIENT_URL, credentials: true }));
+exports.app.use((0, cors_1.default)({
+    origin: (origin, callback) => callback(null, isAllowedOrigin(origin)),
+    credentials: true
+}));
 exports.app.use(express_1.default.json({ limit: "4mb" }));
 exports.app.use((0, cookie_parser_1.default)());
 exports.app.use((req, _res, next) => {
     if (["POST", "PUT", "PATCH", "DELETE"].includes(req.method)) {
         const origin = req.get("origin");
-        if (origin && origin !== env_1.env.CLIENT_URL) {
+        if (origin && !isAllowedOrigin(origin)) {
             _res.status(403).json({ message: "Request origin is not allowed" });
             return;
         }
@@ -64,7 +73,10 @@ exports.app.use(errors_1.notFound);
 exports.app.use(errors_1.errorHandler);
 function attachSocketServer(httpServer) {
     const io = new socket_io_1.Server(httpServer, {
-        cors: { origin: env_1.env.CLIENT_URL, credentials: true }
+        cors: {
+            origin: (origin, callback) => callback(null, isAllowedOrigin(origin)),
+            credentials: true
+        }
     });
     io.use(async (socket, next) => {
         try {
