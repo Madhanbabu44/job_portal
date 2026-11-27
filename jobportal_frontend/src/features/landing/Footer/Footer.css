@@ -1,69 +1,52 @@
-.footer { background: var(--surface); border-top: 1px solid var(--line); padding-top: 3rem; }
-.footer-grid { display: grid; grid-template-columns: 1.5fr repeat(3, 1fr); gap: 2rem; }
-.footer h4 { margin-bottom: 0.7rem; }
-.footer li { margin-bottom: 0.4rem; color: var(--muted); }
-.footer li a:hover { color: var(--brand); }
-.copyright { padding: 2rem 0; }
-@media (max-width: 900px) { .footer-grid { grid-template-columns: 1fr; } }
-
-/* Footer columns */
-.footer-grid > div {
-    transition:
-        transform 0.4s ease,
-        opacity 0.4s ease;
+.footer {
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+  padding-top: 3.5rem;
 }
 
-/* Footer links */
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr repeat(3, 1fr);
+  gap: 2.2rem;
+}
+
+.footer h4 {
+  margin-bottom: 0.85rem;
+  font-size: 0.98rem;
+  font-weight: 700;
+}
+
+.footer li {
+  margin-bottom: 0.48rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
 .footer ul li a {
-    display: inline-block;
-    position: relative;
-    transition:
-        color 0.3s ease,
-        transform 0.3s ease;
+  display: inline-block;
+  position: relative;
+  transition: color 0.2s ease, transform 0.2s ease;
 }
-
 
 .footer ul li a:hover {
-    transform: translateX(7px);
-    color: var(--primary, #2563eb);
+  transform: translateX(4px);
+  color: var(--brand);
 }
 
-/* Underline animation */
-.footer ul li a::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    bottom: -3px;
-    width: 0;
-    height: 2px;
-    background: currentColor;
-    transition: width 0.35s ease;
+.copyright {
+  padding: 2rem 0;
+  margin-top: 2rem;
+  border-top: 1px solid var(--line);
 }
 
-.footer ul li a:hover::after {
-    width: 100%;
-}
-
-/* Logo hover */
-.footer .logo {
-    display: inline-block;
-    transition: transform 0.35s ease;
-}
-
-.footer .logo:hover {
-    transform: translateY(-4px);
-}
-
-/* Copyright */
-.footer .copyright {
-    transition: opacity 0.5s ease;
+@media (max-width: 900px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .footer-grid > div,
-    .footer ul li a,
-    .footer ul li a::after,
-    .footer .logo {
-        transition: none !important;
-    }
+  .footer ul li a {
+    transition: none !important;
+  }
 }

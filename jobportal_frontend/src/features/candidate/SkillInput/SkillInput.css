@@ -1,4 +1,25 @@
-.c-projects { display: flex; flex-direction: column; gap: 1rem; }
-.c-project { display: flex; flex-direction: column; gap: 0.8rem; padding: 1rem; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); }
-.c-project-head { display: flex; justify-content: space-between; align-items: center; }
-.c-projects > .btn { align-self: flex-start; }
+.c-projects {
+  display: flex;
+  flex-direction: column;
+  gap: 1.05rem;
+}
+
+.c-project {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  padding: 1.15rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface-soft);
+}
+
+.c-project-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.c-projects > .btn {
+  align-self: flex-start;
+}

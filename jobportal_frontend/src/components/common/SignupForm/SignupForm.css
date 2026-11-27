@@ -1,3 +1,27 @@
-.role-toggle { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
-.role-btn { padding: 0.6rem; border-radius: 10px; border: 1.5px solid var(--line); background: var(--bg); color: var(--ink); font: 600 0.95rem "Figtree", sans-serif; cursor: pointer; }
-.role-btn[aria-pressed="true"] { border-color: var(--ink); background: var(--sun); color: var(--sun-ink); }
+.role-toggle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.55rem;
+  padding: 0.3rem;
+  background: var(--surface-soft);
+  border-radius: 14px;
+  border: 1px solid var(--line);
+}
+
+.role-btn {
+  padding: 0.62rem;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--muted);
+  font: 600 0.92rem "Plus Jakarta Sans", sans-serif;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.role-btn[aria-pressed="true"] {
+  border-color: color-mix(in srgb, var(--brand) 30%, transparent);
+  background: var(--surface);
+  color: var(--brand);
+  box-shadow: var(--shadow-sm);
+}

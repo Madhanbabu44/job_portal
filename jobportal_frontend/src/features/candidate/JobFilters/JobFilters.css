@@ -1,12 +1,68 @@
-.c-filters { position: sticky; top: 84px; }
-.c-filters-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.8rem; }
-.c-filters-head h3 { margin: 0; }
-.c-fgroup { margin-bottom: 1.2rem; }
-.c-fgroup h4 { font-size: 0.95rem; margin-bottom: 0.5rem; }
-.c-fgroup .check { padding: 0.15rem 0; }
-.c-range { width: 100%; accent-color: var(--brand); }
-.c-pills { display: flex; flex-wrap: wrap; gap: 0.4rem; }
-.c-pill { padding: 0.2rem 0.65rem; border-radius: 99px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); font: 500 0.85rem "Figtree", sans-serif; cursor: pointer; }
-.c-pill:hover { border-color: var(--brand); }
-.c-pill[aria-pressed="true"] { background: var(--sun); color: var(--sun-ink); border-color: var(--ink); }
-.c-filters > .btn { width: 100%; }
+.c-filters {
+  position: sticky;
+  top: 86px;
+}
+
+.c-filters-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.9rem;
+}
+
+.c-filters-head h3 {
+  margin: 0;
+}
+
+.c-fgroup {
+  margin-bottom: 1.3rem;
+}
+
+.c-fgroup h4 {
+  font-size: 0.92rem;
+  font-weight: 700;
+  margin-bottom: 0.55rem;
+}
+
+.c-fgroup .check {
+  padding: 0.18rem 0;
+  font-size: 0.9rem;
+}
+
+.c-range {
+  width: 100%;
+  accent-color: var(--brand);
+}
+
+.c-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.c-pill {
+  padding: 0.28rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface-soft);
+  color: var(--ink);
+  font: 500 0.84rem "Plus Jakarta Sans", sans-serif;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.c-pill:hover {
+  border-color: var(--brand);
+  color: var(--brand);
+}
+
+.c-pill[aria-pressed="true"] {
+  background: var(--brand);
+  color: var(--brand-ink);
+  border-color: var(--brand);
+  font-weight: 600;
+}
+
+.c-filters > .btn {
+  width: 100%;
+}

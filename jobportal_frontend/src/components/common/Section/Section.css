@@ -1,2 +1,9 @@
-.section { padding: 4.5rem 0; }
-.section.alt { background: var(--alt); }
+.section {
+  padding: 5.2rem 0;
+}
+
+.section.alt {
+  background: var(--alt);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}

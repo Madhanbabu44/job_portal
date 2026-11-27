@@ -1,12 +1,57 @@
-.c-shell { display: grid; grid-template-columns: 260px minmax(0, 1fr); min-height: 100vh; }
-.c-content { min-width: 0; }
-.c-main { max-width: 1120px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
-.c-scrim { position: fixed; inset: 0; z-index: 35; background: rgba(10, 12, 28, 0.55); }
-.c-card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 1.4rem; box-shadow: var(--shadow-sm); }
-.c-card h3 { font-size: 1.15rem; margin-bottom: 0.8rem; }
-.c-page-head { margin-bottom: 1.5rem; }
-.c-page-head h1 { font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 800; }
+.c-shell {
+  display: grid;
+  grid-template-columns: 268px minmax(0, 1fr);
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+.c-content {
+  min-width: 0;
+}
+
+.c-main {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 2.2rem 1.75rem 4.5rem;
+}
+
+.c-scrim {
+  position: fixed;
+  inset: 0;
+  z-index: 35;
+  background: rgba(8, 12, 16, 0.6);
+  backdrop-filter: blur(4px);
+}
+
+.c-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.c-card h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 0.85rem;
+}
+
+.c-page-head {
+  margin-bottom: 1.75rem;
+}
+
+.c-page-head h1 {
+  font-size: clamp(1.7rem, 3vw, 2.25rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+
 @media (max-width: 900px) {
-  .c-shell { grid-template-columns: minmax(0, 1fr); }
-  .c-main { padding: 1.5rem 1rem 3rem; }
+  .c-shell {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .c-main {
+    padding: 1.5rem 1rem 3rem;
+  }
 }

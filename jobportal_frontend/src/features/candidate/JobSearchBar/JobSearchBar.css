@@ -1,7 +1,59 @@
-.c-searchwrap { margin-bottom: 1rem; }
-.c-searchbar { position: relative; display: flex; flex-wrap: wrap; gap: 0.6rem; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 0.6rem; box-shadow: var(--shadow-sm); }
-.c-searchbar > input { flex: 1 1 220px; padding: 0.8rem 2.2rem 0.8rem 1rem; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--ink); font: inherit; }
-.c-searchbar > input:focus { outline: none; border-color: var(--brand); }
-.c-search-clear { border: 1px solid var(--line); background: var(--bg); color: var(--muted); border-radius: 10px; width: 38px; font-size: 1.15rem; cursor: pointer; display: grid; place-items: center; }
-.c-search-clear:hover { color: var(--ink); border-color: var(--brand); }
-.c-sel-locs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.7rem; }
+.c-searchwrap {
+  margin-bottom: 1.1rem;
+}
+
+.c-searchbar {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 0.65rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.c-searchbar > input {
+  flex: 1 1 220px;
+  padding: 0.78rem 2.2rem 0.78rem 1rem;
+  border: 1.5px solid transparent;
+  border-radius: 11px;
+  background: var(--surface-soft);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.95rem;
+  transition: border-color 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.c-searchbar > input:focus {
+  outline: none;
+  background: var(--surface);
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px var(--brand-soft);
+}
+
+.c-search-clear {
+  border: 1px solid var(--line);
+  background: var(--surface-soft);
+  color: var(--muted);
+  border-radius: 11px;
+  width: 40px;
+  font-size: 1.15rem;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: border-color 0.18s ease, color 0.18s ease;
+}
+
+.c-search-clear:hover {
+  color: var(--ink);
+  border-color: var(--brand);
+}
+
+.c-sel-locs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}

@@ -1,6 +1,39 @@
-.c-match { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.2rem 0.7rem; border-radius: 99px; font-size: 0.82rem; font-weight: 700; white-space: nowrap; background: var(--alt); }
-.c-match::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--muted); }
-.c-match-high { background: color-mix(in srgb, #12b76a 20%, transparent); }
-.c-match-high::before { background: #12b76a; }
-.c-match-mid { background: color-mix(in srgb, #f79009 20%, transparent); }
-.c-match-mid::before { background: #f79009; }
+.c-match {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  padding: 0.24rem 0.78rem;
+  border-radius: 999px;
+  font: 700 0.8rem "JetBrains Mono", monospace;
+  white-space: nowrap;
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+}
+
+.c-match::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--muted);
+}
+
+.c-match-high {
+  background: color-mix(in srgb, #10b981 16%, transparent);
+  border-color: color-mix(in srgb, #10b981 35%, transparent);
+  color: #059669;
+}
+
+.c-match-high::before {
+  background: #10b981;
+}
+
+.c-match-mid {
+  background: color-mix(in srgb, #f59e0b 16%, transparent);
+  border-color: color-mix(in srgb, #f59e0b 35%, transparent);
+  color: #d97706;
+}
+
+.c-match-mid::before {
+  background: #f59e0b;
+}

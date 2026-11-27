@@ -1,3 +1,21 @@
-.c-avatar, .c-avatar-img { border-radius: 50%; flex: none; }
-.c-avatar { display: grid; place-items: center; color: #fff; font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; }
-.c-avatar-img { object-fit: cover; display: block; }
+.c-avatar,
+.c-avatar-img {
+  border-radius: 50%;
+  flex: none;
+}
+
+.c-avatar {
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-family: "Outfit", sans-serif;
+  font-weight: 800;
+  box-shadow: var(--shadow-sm);
+}
+
+.c-avatar-img {
+  object-fit: cover;
+  display: block;
+  border: 2px solid var(--surface);
+  box-shadow: var(--shadow-sm);
+}

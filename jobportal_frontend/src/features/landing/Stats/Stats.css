@@ -1,5 +1,34 @@
-.stats { background: var(--ink); color: var(--bg); }
-.stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; padding: 2rem 0; text-align: center; }
-.stats strong { display: block; font: 800 2rem "Bricolage Grotesque", sans-serif; }
-.stats span { opacity: 0.75; font-size: 0.95rem; }
-@media (max-width: 900px) { .stats-grid { grid-template-columns: 1fr 1fr; } }
+.stats {
+  background: linear-gradient(135deg, #0b161b, #0f2928);
+  color: #f8fafc;
+  border-top: 1px solid color-mix(in srgb, var(--brand) 25%, transparent);
+  border-bottom: 1px solid color-mix(in srgb, var(--brand) 25%, transparent);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  padding: 2.35rem 0;
+  text-align: center;
+}
+
+.stats strong {
+  display: block;
+  font: 700 2.15rem "JetBrains Mono", "Outfit", monospace;
+  color: #2dd4bf;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.2rem;
+}
+
+.stats span {
+  opacity: 0.82;
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+@media (max-width: 900px) {
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}

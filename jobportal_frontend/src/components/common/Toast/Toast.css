@@ -1,1 +1,16 @@
-.c-toast { position: fixed; left: 50%; bottom: 1.5rem; transform: translateX(-50%); z-index: 60; background: var(--ink); color: var(--bg); padding: 0.8rem 1.3rem; border-radius: 12px; font-weight: 600; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25); max-width: 92vw; }
+.c-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 1.75rem;
+  transform: translateX(-50%);
+  z-index: 60;
+  background: var(--ink);
+  color: var(--bg);
+  padding: 0.82rem 1.4rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.92rem;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.28);
+  max-width: 92vw;
+  border: 1px solid color-mix(in srgb, var(--bg) 16%, transparent);
+}

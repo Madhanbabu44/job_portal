@@ -1,27 +1,70 @@
-.btn { 
-    display: inline-block; 
-    padding: 0.7rem 1.2rem; 
-    border-radius: 10px; 
-    font: 600 1rem "Figtree", sans-serif; 
-    border: 1.5px solid transparent; 
-    cursor: pointer; 
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.68rem 1.25rem;
+  border-radius: 12px;
+  font: 600 0.94rem "Plus Jakarta Sans", sans-serif;
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  transition: transform 0.16s var(--ease-out), box-shadow 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  text-decoration: none;
+  white-space: nowrap;
 }
-.btn:hover { 
-    filter: brightness(1.08); 
+
+.btn:hover {
+  transform: translateY(-1px);
 }
-.btn-primary { 
-    background: var(--brand); 
-    color: var(--brand-ink); 
+
+.btn:active {
+  transform: translateY(0);
 }
-.btn-secondary { 
-    border-color: var(--brand); 
-    color: var(--brand); 
+
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
 }
-.btn-ghost { 
-    color: var(--ink); 
-    border-color: var(--line); 
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--brand), var(--brand-hover));
+  color: var(--brand-ink);
+  box-shadow: 0 4px 14px color-mix(in srgb, var(--brand) 28%, transparent);
 }
-.btn-light { 
-    background: var(--sun); 
-    color: var(--sun-ink); 
+
+.btn-primary:hover {
+  box-shadow: var(--shadow-glow);
+}
+
+.btn-secondary {
+  background: var(--brand-soft);
+  border-color: color-mix(in srgb, var(--brand) 35%, transparent);
+  color: var(--brand);
+}
+
+.btn-secondary:hover {
+  background: color-mix(in srgb, var(--brand) 18%, transparent);
+  border-color: var(--brand);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--line);
+}
+
+.btn-ghost:hover {
+  background: var(--surface-soft);
+  border-color: color-mix(in srgb, var(--muted) 45%, transparent);
+}
+
+.btn-light {
+  background: var(--sun);
+  color: var(--sun-ink);
+  box-shadow: 0 4px 14px color-mix(in srgb, var(--sun) 26%, transparent);
+}
+
+.btn-light:hover {
+  filter: brightness(1.05);
 }

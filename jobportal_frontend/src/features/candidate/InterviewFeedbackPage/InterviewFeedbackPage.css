@@ -1,3 +1,18 @@
-.c-feed-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; flex-wrap: wrap; }
-.c-feed-tabs { margin-bottom: 1.2rem; }
-.c-feed { display: flex; flex-direction: column; gap: 1rem; max-width: 820px; }
+.c-feed-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.c-feed-tabs {
+  margin-bottom: 1.25rem;
+}
+
+.c-feed {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  max-width: 840px;
+}

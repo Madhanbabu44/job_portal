@@ -1,7 +1,8 @@
 .hr-page {
   display: grid;
-  gap: 1.5rem;
+  gap: 1.6rem;
 }
+
 .hr-page-head {
   display: flex;
   justify-content: space-between;
@@ -9,156 +10,210 @@
   gap: 1rem;
   flex-wrap: wrap;
 }
+
 .hr-page-head h1 {
-  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-size: clamp(1.7rem, 3vw, 2.25rem);
   font-weight: 800;
+  letter-spacing: -0.025em;
 }
+
 .hr-card {
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 14px;
-  padding: 1.4rem;
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
   box-shadow: var(--shadow-sm);
 }
+
 .hr-kpis {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1rem;
+  gap: 1.1rem;
 }
+
 .hr-kpi {
   display: flex;
   flex-direction: column;
-  gap: 0.25rem;
+  gap: 0.28rem;
+  transition: transform 0.22s var(--ease-out), border-color 0.22s ease, box-shadow 0.22s ease;
 }
+
+.hr-kpi:hover {
+  transform: translateY(-3px);
+  border-color: color-mix(in srgb, var(--brand) 38%, transparent);
+  box-shadow: var(--shadow-md);
+}
+
 .hr-kpi strong {
-  font-size: 1.8rem;
-  font-family: "Bricolage Grotesque", sans-serif;
+  font-size: 1.9rem;
+  font-family: "JetBrains Mono", "Outfit", monospace;
+  color: var(--brand);
 }
+
 .hr-grid-2 {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.2rem;
+  gap: 1.25rem;
 }
+
 .hr-jobs-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
-  gap: 1.3rem;
+  gap: 1.4rem;
   align-items: start;
 }
+
 .hr-section-head {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 1rem;
+  margin-bottom: 1.1rem;
 }
+
 .hr-list {
   display: flex;
   flex-direction: column;
-  gap: 0.9rem;
+  gap: 0.95rem;
 }
+
 .hr-list-row {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 0.8rem;
+  gap: 0.85rem;
   flex-wrap: wrap;
 }
+
 .hr-job-item {
-  padding: 0.95rem;
-  border-radius: 12px;
+  padding: 1.05rem;
+  border-radius: 14px;
   border: 1px solid var(--line);
-  background: var(--bg);
+  background: var(--surface-soft);
   display: grid;
-  gap: 0.7rem;
+  gap: 0.75rem;
+  transition: border-color 0.18s ease;
 }
+
+.hr-job-item:hover {
+  border-color: color-mix(in srgb, var(--brand) 38%, transparent);
+}
+
 .hr-job-actions,
 .hr-job-meta,
 .hr-chips {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 0.55rem;
   flex-wrap: wrap;
 }
+
 .hr-job-meta {
   justify-content: space-between;
 }
+
 .hr-form {
   display: grid;
-  gap: 1rem;
+  gap: 1.05rem;
 }
+
 .hr-company-form {
   max-width: 780px;
 }
+
 .hr-form-row {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.9rem;
+  gap: 0.95rem;
 }
+
 .hr-select-group {
   display: grid;
-  gap: 0.35rem;
+  gap: 0.38rem;
 }
+
 .hr-select-group label {
   font-weight: 600;
-  font-size: 0.9rem;
+  font-size: 0.88rem;
 }
+
 .hr-select-group select,
 .hr-select-group textarea,
 .hr-status-select {
-  padding: 0.65rem 0.85rem;
-  border-radius: 10px;
-  border: 1px solid var(--line);
-  background: var(--bg);
+  padding: 0.7rem 0.9rem;
+  border-radius: 12px;
+  border: 1.5px solid var(--line);
+  background: var(--surface-soft);
   color: var(--ink);
   font: inherit;
+  font-size: 0.94rem;
+  transition: border-color 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease;
 }
+
 .hr-select-group select:focus,
 .hr-select-group textarea:focus,
 .hr-status-select:focus {
   outline: none;
   border-color: var(--brand);
+  background: var(--surface);
+  box-shadow: 0 0 0 3px var(--brand-soft);
 }
+
 .hr-subhead {
-  margin-top: 0.4rem;
-  padding-top: 0.8rem;
+  margin-top: 0.45rem;
+  padding-top: 0.85rem;
   border-top: 1px solid var(--line);
 }
+
 .hr-filter-pills {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem;
+  gap: 0.55rem;
 }
+
 .hr-pill {
-  padding: 0.45rem 0.9rem;
-  border-radius: 99px;
+  padding: 0.46rem 0.98rem;
+  border-radius: 999px;
   border: 1px solid var(--line);
   background: var(--surface);
-  color: var(--ink);
+  color: var(--muted);
   font: inherit;
   font-size: 0.88rem;
   font-weight: 600;
   cursor: pointer;
+  transition: all 0.18s ease;
 }
+
+.hr-pill:hover {
+  border-color: var(--brand);
+  color: var(--brand);
+}
+
 .hr-pill.active {
   background: var(--brand);
   border-color: var(--brand);
   color: var(--brand-ink);
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--brand) 22%, transparent);
 }
+
 .hr-applicant-card {
   display: grid;
-  gap: 0.75rem;
+  gap: 0.8rem;
 }
+
 .hr-applicant-note {
   font-size: 0.92rem;
   color: var(--muted);
 }
+
 .hr-status {
-  padding: 0.25rem 0.75rem;
-  border-radius: 99px;
+  padding: 0.25rem 0.78rem;
+  border-radius: 999px;
   font-size: 0.8rem;
   font-weight: 700;
-  background: var(--alt);
+  background: var(--brand-soft);
+  color: var(--brand);
 }
+
 @media (max-width: 900px) {
   .hr-kpis {
     grid-template-columns: repeat(2, 1fr);

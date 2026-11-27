@@ -1,26 +1,180 @@
-.c-appcard { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 1.3rem; box-shadow: var(--shadow-sm); }
-.c-appcard-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; flex-wrap: wrap; }
-.c-appcard-title { display: flex; gap: 1rem; align-items: center; }
-.c-appcard h3 { font-size: 1.1rem; }
-.c-status { padding: 0.25rem 0.8rem; border-radius: 99px; font-weight: 700; font-size: 0.82rem; background: var(--alt); }
-.c-status-Shortlisted { background: color-mix(in srgb, #2e90fa 22%, transparent); }
-.c-status-Interview { background: color-mix(in srgb, #f79009 24%, transparent); }
-.c-status-Offer { background: color-mix(in srgb, #12b76a 24%, transparent); }
-.c-status-Rejected { background: color-mix(in srgb, #f04438 20%, transparent); }
-.c-flow { display: flex; margin: 1.4rem 0 1rem; padding: 0; }
-.c-flow li { flex: 1; position: relative; text-align: center; font-size: 0.8rem; color: var(--muted); }
-.c-flow li::before { content: ""; display: block; width: 14px; height: 14px; margin: 0 auto 0.35rem; border-radius: 50%; background: var(--line); position: relative; z-index: 1; }
-.c-flow li::after { content: ""; position: absolute; top: 6px; left: -50%; width: 100%; height: 2px; background: var(--line); }
-.c-flow li:first-child::after { display: none; }
-.c-flow li.done { color: var(--ink); font-weight: 600; }
-.c-flow li.done::before, .c-flow li.done::after { background: var(--brand); }
-.c-app-note { margin-top: 0.6rem; padding: 0.65rem 0.85rem; border-radius: 10px; background: var(--bg); border: 1px solid var(--line); font-size: 0.92rem; }
-.c-note-form { display: grid; gap: 0.6rem; margin-top: 0.8rem; }
-.c-note-form textarea { width: 100%; padding: 0.65rem 0.85rem; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); font: inherit; resize: vertical; }
-.c-note-form textarea:focus { outline: none; border-color: var(--brand); }
-.c-note-btns { display: flex; gap: 0.5rem; }
-.c-timeline { margin: 0.9rem 0 0.2rem; padding: 0.75rem 0.9rem; border-left: 2px solid var(--brand); background: var(--bg); border-radius: 0 10px 10px 0; display: grid; gap: 0.45rem; font-size: 0.9rem; }
-.c-timeline li { display: flex; align-items: center; gap: 0.55rem; }
-.c-timeline-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--brand); flex: none; }
-.c-appcard-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.9rem; align-items: center; }
-.c-withdraw-confirm { display: inline-flex; gap: 0.4rem; align-items: center; }
+.c-appcard {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 1.4rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.c-appcard-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.c-appcard-title {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.c-appcard h3 {
+  font-size: 1.12rem;
+  font-weight: 700;
+}
+
+.c-status {
+  padding: 0.26rem 0.82rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.8rem;
+  background: var(--surface-soft);
+}
+
+.c-status-Shortlisted {
+  background: color-mix(in srgb, #0ea5e9 18%, transparent);
+  color: #0284c7;
+}
+
+.c-status-Interview {
+  background: color-mix(in srgb, #f59e0b 20%, transparent);
+  color: #d97706;
+}
+
+.c-status-Offer {
+  background: color-mix(in srgb, #10b981 20%, transparent);
+  color: #059669;
+}
+
+.c-status-Rejected {
+  background: color-mix(in srgb, #ef4444 18%, transparent);
+  color: #dc2626;
+}
+
+.c-flow {
+  display: flex;
+  margin: 1.45rem 0 1.05rem;
+  padding: 0;
+}
+
+.c-flow li {
+  flex: 1;
+  position: relative;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.c-flow li::before {
+  content: "";
+  display: block;
+  width: 14px;
+  height: 14px;
+  margin: 0 auto 0.35rem;
+  border-radius: 50%;
+  background: var(--line);
+  position: relative;
+  z-index: 1;
+}
+
+.c-flow li::after {
+  content: "";
+  position: absolute;
+  top: 6px;
+  left: -50%;
+  width: 100%;
+  height: 2px;
+  background: var(--line);
+}
+
+.c-flow li:first-child::after {
+  display: none;
+}
+
+.c-flow li.done {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.c-flow li.done::before,
+.c-flow li.done::after {
+  background: var(--brand);
+}
+
+.c-app-note {
+  margin-top: 0.65rem;
+  padding: 0.7rem 0.9rem;
+  border-radius: 12px;
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+  font-size: 0.92rem;
+}
+
+.c-note-form {
+  display: grid;
+  gap: 0.65rem;
+  margin-top: 0.85rem;
+}
+
+.c-note-form textarea {
+  width: 100%;
+  padding: 0.7rem 0.9rem;
+  border-radius: 12px;
+  border: 1.5px solid var(--line);
+  background: var(--surface-soft);
+  color: var(--ink);
+  font: inherit;
+  resize: vertical;
+}
+
+.c-note-form textarea:focus {
+  outline: none;
+  border-color: var(--brand);
+  background: var(--surface);
+}
+
+.c-note-btns {
+  display: flex;
+  gap: 0.55rem;
+}
+
+.c-timeline {
+  margin: 0.95rem 0 0.25rem;
+  padding: 0.8rem 1rem;
+  border-left: 2.5px solid var(--brand);
+  background: var(--surface-soft);
+  border-radius: 0 12px 12px 0;
+  display: grid;
+  gap: 0.48rem;
+  font-size: 0.88rem;
+}
+
+.c-timeline li {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.c-timeline-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--brand);
+  flex: none;
+}
+
+.c-appcard-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 1rem;
+  align-items: center;
+}
+
+.c-withdraw-confirm {
+  display: inline-flex;
+  gap: 0.45rem;
+  align-items: center;
+}

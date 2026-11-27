@@ -1,5 +1,32 @@
-.chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
-.chip { padding: 0.2rem 0.7rem; border-radius: 999px; background: var(--alt); font: 400 0.85rem "Figtree", sans-serif; color: var(--ink); border: 1px solid transparent; }
-.chip-accent { background: var(--sun); color: var(--sun-ink); font-weight: 600; }
-button.chip { border-color: var(--line); cursor: pointer; }
-button.chip:hover { border-color: var(--brand); }
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.chip {
+  padding: 0.26rem 0.78rem;
+  border-radius: 999px;
+  background: var(--surface-soft);
+  font: 500 0.82rem "Plus Jakarta Sans", sans-serif;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  transition: border-color 0.16s ease, background-color 0.16s ease, color 0.16s ease;
+}
+
+.chip-accent {
+  background: var(--brand-soft);
+  color: var(--brand);
+  border-color: color-mix(in srgb, var(--brand) 28%, transparent);
+  font-weight: 600;
+}
+
+button.chip {
+  cursor: pointer;
+}
+
+button.chip:hover {
+  border-color: var(--brand);
+  color: var(--brand);
+}

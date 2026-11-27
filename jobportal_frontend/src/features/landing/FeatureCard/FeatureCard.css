@@ -1,4 +1,37 @@
-.feature-card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 1.5rem; }
-.feature-icon { font-size: 1.8rem; }
-.feature-card h3 { margin: 0.7rem 0 0.4rem; font-size: 1.2rem; }
-.feature-card p { color: var(--muted); }
+.feature-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 1.7rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.3s var(--ease-out), border-color 0.25s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  border-color: color-mix(in srgb, var(--brand) 40%, transparent);
+  box-shadow: var(--shadow-md);
+}
+
+.feature-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: var(--brand-soft);
+  color: var(--brand);
+  font-size: 1.55rem;
+}
+
+.feature-card h3 {
+  margin: 0.95rem 0 0.45rem;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.feature-card p {
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
