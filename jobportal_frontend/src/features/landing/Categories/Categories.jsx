@@ -7,14 +7,10 @@ import "./Categories.css";
 const Categories = ({ selectedCategory, onSelectCategory }) => {
     return (
         <Section id="categories">
-
-            <div
-                data-aos="zoom-in"
-                data-aos-duration="1000"
-            >
+            <div data-aos="fade-up">
                 <SectionHeading
                     title="Browse by what you can build"
-                    subtitle="Click any track to filter fresh openings below."
+                    subtitle="Pick any engineering or design track to filter fresher openings above."
                 />
             </div>
 
@@ -22,16 +18,8 @@ const Categories = ({ selectedCategory, onSelectCategory }) => {
                 {CATEGORIES.map((c, index) => (
                     <div
                         key={c.name}
-                        data-aos={
-                            index % 3 === 0
-                                ? "flip-left"
-                                : index % 3 === 1
-                                    ? "zoom-in-up"
-                                    : "flip-right"
-                        }
-                        data-aos-delay={index * 120}
-                        data-aos-duration="1000"
-                        data-aos-easing="ease-out-cubic"
+                        data-aos="fade-up"
+                        data-aos-delay={index * 60}
                     >
                         <CategoryCard
                             {...c}
@@ -41,7 +29,6 @@ const Categories = ({ selectedCategory, onSelectCategory }) => {
                     </div>
                 ))}
             </div>
-
         </Section>
     );
 };

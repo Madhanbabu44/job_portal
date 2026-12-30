@@ -4,7 +4,6 @@ import StatCard from "../StatCard/StatCard";
 import JobListCard from "../JobListCard/JobListCard";
 import ProfileCompleteness from "../ProfileCompleteness/ProfileCompleteness";
 import Button from "../../../components/common/Button/Button";
-//import { CANDIDATE_JOBS } from "../../../api";
 import { matchScore } from "../../../utils/match";
 import { profilePercent } from "../../../utils/profile";
 import "./Overview.css";
@@ -29,33 +28,47 @@ export default function Overview() {
     .slice(0, 3);
 
   return (
-    <>
-      <div className="c-page-head">
-        <h1>Welcome back, {candidateName.split(" ")[0]} 👋</h1>
-        <p className="muted">Here is where your job search stands today.</p>
-      </div>
+    <div className="c-overview">
+      <section className="c-overview-hero">
+        <div className="c-overview-welcome">
+          <span className="c-overview-kicker">Candidate Workspace</span>
+          <h1>Welcome back, {candidateName.split(" ")[0]}</h1>
+          <p className="muted">
+            Track your active applications, review skill matches, and apply to verified fresher roles.
+          </p>
+          <div className="c-overview-cta-row">
+            <Button onClick={() => onView("jobs")}>Browse fresher jobs</Button>
+            <Button variant="ghost" onClick={() => onView("applications")}>View applications</Button>
+          </div>
+        </div>
+        <ProfileCompleteness profile={profile} onEdit={() => onView("profile")} />
+      </section>
+
       <div className="c-stats">
         <StatCard icon="📨" label="Applications" value={applications.length} />
-        <StatCard icon="🎯" label="Shortlisted or interview" value={active} />
+        <StatCard icon="🎯" label="Shortlisted / Interview" value={active} />
         <StatCard icon="⭐" label="Saved jobs" value={ctx.savedIds.length} />
         <StatCard icon="🧑‍💻" label="Profile strength" value={`${profilePercent(profile)}%`} />
       </div>
+
       <div className="c-overview-grid">
         <section>
           <div className="c-section-head">
             <h2>Recommended for you</h2>
             <Button variant="ghost" onClick={() => onView("jobs")}>See all jobs</Button>
           </div>
-          <div className="c-list-col">{recommended.map((j) => <JobListCard key={j.id} job={j} ctx={ctx} />)}</div>
+          <div className="c-list-col">
+            {recommended.map((j) => <JobListCard key={j.id} job={j} ctx={ctx} />)}
+          </div>
         </section>
+
         <aside className="c-overview-side">
-          <ProfileCompleteness profile={profile} onEdit={() => onView("profile")} />
           <section className="c-card">
-            <h3>Interview tips</h3>
+            <h3>Interview readiness</h3>
             <ul className="c-tips">{TIPS.map((t) => <li key={t}>{t}</li>)}</ul>
           </section>
         </aside>
       </div>
-    </>
+    </div>
   );
 }

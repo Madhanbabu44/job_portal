@@ -24,7 +24,7 @@ export default function Hero({ onSearch }) {
 
   useEffect(() => {
     AOS.init({
-      duration: 800,
+      duration: 700,
       once: true,
       easing: "ease-out-cubic",
     });
@@ -33,26 +33,29 @@ export default function Hero({ onSearch }) {
   return (
     <section className="hero" id="top">
       <div className="container hero-grid">
+        <div className="hero-copy">
+          <span className="hero-eyebrow" data-aos="fade-up" data-aos-delay="0">
+            0–1 Yrs Experience · Verified Fresher Roles
+          </span>
 
-        <div>
-          <h1 data-aos="fade-up" data-aos-delay="0">
-            Your first job should not ask for experience.
+          <h1 data-aos="fade-up" data-aos-delay="80">
+            Your first job should not ask for <span>experience.</span>
           </h1>
 
           <p
             className="lead"
             data-aos="fade-up"
-            data-aos-delay="150"
+            data-aos-delay="160"
           >
-            FreshHire lists only fresher, trainee and internship roles,
-            so every job you see is one you can actually get.
+            FreshHire curates entry-level, trainee, and internship roles where
+            your projects and skills matter more than years on a resume.
           </p>
 
           <form
             className="search"
             onSubmit={onSubmit}
             data-aos="fade-up"
-            data-aos-delay="300"
+            data-aos-delay="240"
           >
             <input
               value={query}
@@ -77,28 +80,29 @@ export default function Hero({ onSearch }) {
           </form>
 
           <div
-            className="chips"
+            className="hero-trending"
             data-aos="fade-up"
-            data-aos-delay="450"
+            data-aos-delay="320"
           >
-            {POPULAR.map((s, index) => (
-              <div key={s} data-aos="fade-up" data-aos-delay={index * 100}>
-                <Chip onClick={() => handleChipClick(s)}>
+            <span className="hero-trending-label">Trending:</span>
+            <div className="chips">
+              {POPULAR.map((s) => (
+                <Chip key={s} onClick={() => handleChipClick(s)}>
                   {s}
                 </Chip>
-              </div>
-            ))}
+              ))}
+            </div>
           </div>
         </div>
 
         <div
+          className="hero-visual"
           data-aos="zoom-in"
-          data-aos-delay="300"
-          data-aos-duration="1000"
+          data-aos-delay="220"
+          data-aos-duration="850"
         >
           <OfferLetter />
         </div>
-
       </div>
     </section>
   );

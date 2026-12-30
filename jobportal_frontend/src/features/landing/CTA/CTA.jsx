@@ -5,33 +5,20 @@ const CTA = ({ onSignup }) => {
     return (
         <section className="cta">
             <div className="container">
-
-                <h2
-                    data-aos="zoom-in-up"
-                    data-aos-duration="1000"
-                >
-                    Ready for your first step?
-                </h2>
-
-                <p
-                    data-aos="fade-up"
-                    data-aos-delay="200"
-                    data-aos-duration="900"
-                >
-                    Create your profile and see your match score in under five minutes.
-                </p>
-
-                <div
-                    className="cta-button"
-                    data-aos="zoom-in"
-                    data-aos-delay="400"
-                    data-aos-duration="800"
-                >
-                    <Button variant="light" onClick={onSignup}>
-                        Create free profile
-                    </Button>
+                <div className="cta-box" data-aos="fade-up">
+                    <div className="cta-copy">
+                        <span className="cta-kicker">Start in 5 minutes</span>
+                        <h2>Ready for your first step?</h2>
+                        <p>
+                            Create your profile, add your best projects, and see your match score across fresher roles.
+                        </p>
+                    </div>
+                    <div className="cta-button">
+                        <Button variant="light" onClick={onSignup}>
+                            Create free profile
+                        </Button>
+                    </div>
                 </div>
-
             </div>
         </section>
     );

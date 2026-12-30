@@ -1,14 +1,55 @@
+.c-overview {
+  display: grid;
+  gap: 2.25rem;
+}
+
+.c-overview-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 1.75rem;
+  align-items: center;
+}
+
+.c-overview-welcome {
+  padding: 0.5rem 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.65rem;
+}
+
+.c-overview-kicker {
+  display: inline-block;
+  align-self: flex-start;
+  font: 600 0.75rem "Inter", sans-serif;
+  color: var(--brand);
+  background: var(--brand-soft);
+  padding: 0.24rem 0.7rem;
+  border-radius: 999px;
+}
+
+.c-overview-welcome h1 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: clamp(1.7rem, 2.8vw, 2.15rem);
+}
+
+.c-overview-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
 .c-stats {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 1.1rem;
-  margin-bottom: 2.1rem;
+  gap: 1.25rem;
 }
 
 .c-overview-grid {
   display: grid;
   grid-template-columns: 1.7fr 1fr;
-  gap: 1.5rem;
+  gap: 1.75rem;
   align-items: start;
 }
 
@@ -16,11 +57,11 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 1rem;
+  margin-bottom: 1.15rem;
 }
 
 .c-section-head h2 {
-  font-size: 1.32rem;
+  font-size: 1.25rem;
   font-weight: 700;
 }
 
@@ -28,7 +69,7 @@
 .c-overview-side {
   display: flex;
   flex-direction: column;
-  gap: 1.1rem;
+  gap: 1.25rem;
 }
 
 .c-tips {
@@ -37,16 +78,18 @@
   color: var(--muted);
   display: flex;
   flex-direction: column;
-  gap: 0.48rem;
-  font-size: 0.93rem;
+  gap: 0.65rem;
+  font-size: 0.92rem;
 }
 
-@media (max-width: 900px) {
-  .c-stats {
-    grid-template-columns: 1fr 1fr;
-  }
+@media (max-width: 960px) {
+  .c-overview-hero,
   .c-overview-grid {
     grid-template-columns: 1fr;
+  }
+
+  .c-stats {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 

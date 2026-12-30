@@ -1,56 +1,44 @@
 .cta {
-  position: relative;
-  overflow: hidden;
-  background: linear-gradient(135deg, #0b161b 0%, #0f3a36 55%, #0d9488 100%);
-  color: #f8fafc;
-  text-align: center;
-  padding: 5.2rem 0;
+  padding: 2rem 0 5rem;
 }
 
-.cta::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(500px 260px at 50% 0%, rgba(45, 212, 191, 0.2), transparent 70%);
-  pointer-events: none;
+.cta-box {
+  background: linear-gradient(135deg, rgba(79, 70, 229, 0.9), rgba(14, 165, 233, 0.85));
+  backdrop-filter: blur(18px);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: var(--radius-lg);
+  padding: 3.25rem 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+  box-shadow: var(--shadow-md);
 }
 
-.cta h2 {
-  font-size: clamp(1.9rem, 4vw, 2.75rem);
-  font-weight: 800;
-  position: relative;
-}
-
-.cta p {
-  margin: 0.9rem auto 1.8rem;
-  max-width: 54ch;
-  opacity: 0.88;
-  font-size: 1.05rem;
-  position: relative;
-}
-
-.cta-button {
+.cta-kicker {
   display: inline-block;
-  position: relative;
+  font: 600 0.76rem "Inter", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #e0e7ff;
+  margin-bottom: 0.45rem;
 }
 
-.cta-button button {
-  position: relative;
-  overflow: hidden;
-  transition: transform 0.25s var(--ease-out), box-shadow 0.25s ease;
+.cta-box h2 {
+  font-size: clamp(1.85rem, 3.2vw, 2.45rem);
+  color: #ffffff;
 }
 
-.cta-button button:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.28);
+.cta-box p {
+  color: rgba(255, 255, 255, 0.9);
+  margin-top: 0.55rem;
+  max-width: 50ch;
 }
 
-.cta-button button:active {
-  transform: scale(0.97);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .cta-button button {
-    transition: none !important;
+@media (max-width: 720px) {
+  .cta-box {
+    padding: 2.25rem 1.5rem;
   }
 }

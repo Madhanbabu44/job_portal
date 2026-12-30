@@ -6,6 +6,7 @@ import { getPortalBasePath, ROUTES } from "./routePaths";
 import ProtectedRoute from "./ProtectedRoute";
 
 import LandingPage from "../features/landing/LandingPage/LandingPage";
+import AuthPage from "../features/auth/AuthPage";
 
 import CandidateApp from "../features/candidate/CandidateApp/CandidateApp";
 import Overview from "../features/candidate/Overview/Overview";
@@ -52,6 +53,8 @@ export default function AppRoutes() {
       {logoutError && <p role="alert" className="field-error">{logoutError}</p>}
       <Routes>
         <Route path={ROUTES.HOME} element={<LandingPage onAuthSuccess={handleAuthSuccess} />} />
+        <Route path={ROUTES.LOGIN} element={<AuthPage mode="login" onSuccess={handleAuthSuccess} />} />
+        <Route path={ROUTES.SIGNUP} element={<AuthPage mode="signup" onSuccess={handleAuthSuccess} />} />
 
         <Route
           path={ROUTES.CANDIDATE}

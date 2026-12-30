@@ -3,12 +3,12 @@
   align-items: center;
   justify-content: center;
   gap: 0.45rem;
-  padding: 0.68rem 1.25rem;
-  border-radius: 12px;
-  font: 600 0.94rem "Plus Jakarta Sans", sans-serif;
-  border: 1.5px solid transparent;
+  padding: 0.65rem 1.25rem;
+  border-radius: var(--radius-sm);
+  font: 600 0.9rem "Inter", sans-serif;
+  border: 1px solid transparent;
   cursor: pointer;
-  transition: transform 0.16s var(--ease-out), box-shadow 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  transition: transform 0.16s var(--ease-out), box-shadow 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
   text-decoration: none;
   white-space: nowrap;
 }
@@ -30,7 +30,7 @@
 .btn-primary {
   background: linear-gradient(135deg, var(--brand), var(--brand-hover));
   color: var(--brand-ink);
-  box-shadow: 0 4px 14px color-mix(in srgb, var(--brand) 28%, transparent);
+  box-shadow: 0 4px 14px color-mix(in srgb, var(--brand) 26%, transparent);
 }
 
 .btn-primary:hover {
@@ -39,32 +39,32 @@
 
 .btn-secondary {
   background: var(--brand-soft);
-  border-color: color-mix(in srgb, var(--brand) 35%, transparent);
+  border-color: color-mix(in srgb, var(--brand) 28%, transparent);
   color: var(--brand);
 }
 
 .btn-secondary:hover {
-  background: color-mix(in srgb, var(--brand) 18%, transparent);
+  background: color-mix(in srgb, var(--brand) 16%, transparent);
   border-color: var(--brand);
 }
 
 .btn-ghost {
-  background: transparent;
+  background: var(--surface-glass);
+  backdrop-filter: blur(10px);
   color: var(--ink);
   border-color: var(--line);
 }
 
 .btn-ghost:hover {
   background: var(--surface-soft);
-  border-color: color-mix(in srgb, var(--muted) 45%, transparent);
 }
 
 .btn-light {
-  background: var(--sun);
-  color: var(--sun-ink);
-  box-shadow: 0 4px 14px color-mix(in srgb, var(--sun) 26%, transparent);
+  background: #ffffff;
+  color: #0f172a;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.12);
 }
 
 .btn-light:hover {
-  filter: brightness(1.05);
+  background: #f8fafc;
 }

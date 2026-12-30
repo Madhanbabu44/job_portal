@@ -7,7 +7,7 @@ function CountUp({ value }) {
 
   useEffect(() => {
     const target = parseFloat(value.replace(/,/g, ""));
-    const duration =8000;
+    const duration = 1800;
     const startTime = performance.now();
 
     const animate = (currentTime) => {
@@ -45,12 +45,13 @@ function CountUp({ value }) {
 export default function Stats() {
   return (
     <section className="stats">
-      <div className="container stats-grid">
+      <div className="container stats-strip">
         {STATS.map((s, index) => (
           <div
             key={s.label}
+            className="stat-item"
             data-aos="fade-up"
-            data-aos-delay={index * 150}
+            data-aos-delay={index * 100}
           >
             <CountUp value={s.value} />
             <span>{s.label}</span>

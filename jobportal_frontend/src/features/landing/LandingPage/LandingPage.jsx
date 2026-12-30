@@ -1,18 +1,19 @@
 import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 import Navbar from "../Navbar/Navbar";
 import Hero from "../Hero/Hero";
-import Stats from "../Stats/Stats";
-import Features from "../Features/Feature";
-import HowItWorks from "../HowItWorks/HowItWorks";
 import Categories from "../Categories/Categories";
 import FeaturedJobs from "../FeaturedJobs/FeatureJobs";
+import HowItWorks from "../HowItWorks/HowItWorks";
+import Features from "../Features/Feature";
+import Stats from "../Stats/Stats";
 import Testimonials from "../Testimonials/Testmonials";
 import CTA from "../CTA/CTA";
 import Footer from "../Footer/Footer";
-import AuthModal from "../../../components/common/AuthModal/AuthModal";
+import { ROUTES } from "../../../routes/routePaths";
 
-export default function LandingPage({ onAuthSuccess }) {
-    const [authMode, setAuthMode] = useState(null); // null | "login" | "signup"
+export default function LandingPage() {
+    const navigate = useNavigate();
     const [jobFilter, setJobFilter] = useState({
         query: "",
         location: "",
@@ -45,12 +46,9 @@ export default function LandingPage({ onAuthSuccess }) {
 
     return (
         <>
-            <Navbar onLogin={() => setAuthMode("login")} onSignup={() => setAuthMode("signup")} />
+            <Navbar onLogin={() => navigate(ROUTES.LOGIN)} onSignup={() => navigate(ROUTES.SIGNUP)} />
             <main>
                 <Hero onSearch={handleHeroSearch} />
-                <Stats />
-                <Features />
-                <HowItWorks />
                 <Categories
                     selectedCategory={jobFilter.category}
                     onSelectCategory={handleCategorySelect}
@@ -58,13 +56,15 @@ export default function LandingPage({ onAuthSuccess }) {
                 <FeaturedJobs
                     filter={jobFilter}
                     onFilterChange={setJobFilter}
-                    onApplyClick={() => setAuthMode("signup")}
+                    onApplyClick={() => navigate(ROUTES.SIGNUP)}
                 />
+                <Stats />
+                <HowItWorks />
+                <Features />
                 <Testimonials />
-                <CTA onSignup={() => setAuthMode("signup")} />
+                <CTA onSignup={() => navigate(ROUTES.SIGNUP)} />
             </main>
             <Footer />
-            {authMode && <AuthModal mode={authMode} onClose={() => setAuthMode(null)} onSwitch={setAuthMode} onSuccess={onAuthSuccess} />}
         </>
     );
 }

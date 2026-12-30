@@ -1,56 +1,54 @@
 .steps {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1.5rem;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.25rem;
 }
 
 .steps li {
-  background: var(--surface);
-  border: 1px solid var(--line);
+  background: var(--surface-glass);
+  backdrop-filter: blur(14px);
+  border: 1px solid var(--glass-border);
   border-radius: var(--radius-md);
   padding: 1.5rem;
   box-shadow: var(--shadow-sm);
-  transition: transform 0.3s var(--ease-out), box-shadow 0.3s ease, border-color 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
 }
 
-.steps li:hover {
-  transform: translateY(-6px);
-  border-color: color-mix(in srgb, var(--brand) 42%, transparent);
-  box-shadow: var(--shadow-md);
+.step-head {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.25rem;
 }
 
 .step-no {
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  border-radius: 14px;
-  background: linear-gradient(135deg, var(--brand), var(--brand-hover));
-  color: var(--brand-ink);
-  font: 700 1.15rem "JetBrains Mono", "Outfit", monospace;
-  margin-bottom: 1rem;
-  box-shadow: 0 4px 12px color-mix(in srgb, var(--brand) 25%, transparent);
-  transition: transform 0.3s var(--ease-out);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--brand);
+  background: var(--brand-soft);
+  padding: 0.24rem 0.65rem;
+  border-radius: 999px;
 }
 
-.steps li:hover .step-no {
-  transform: scale(1.08) rotate(5deg);
+.step-line {
+  display: none;
 }
 
 .steps h3 {
-  font-size: 1.15rem;
+  font-size: 1.1rem;
   font-weight: 700;
-  margin-bottom: 0.4rem;
 }
 
 .steps p {
   color: var(--muted);
-  font-size: 0.93rem;
+  font-size: 0.92rem;
 }
 
 @media (max-width: 900px) {
   .steps {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 

@@ -53,11 +53,10 @@
   align-items: center;
   gap: 1rem;
   padding: 0.95rem 1.25rem;
-  background: var(--surface-glass);
-  backdrop-filter: blur(16px);
+  background: var(--surface);
   border: 1px solid var(--line);
   border-radius: var(--radius-md);
-  box-shadow: var(--shadow-md);
+  box-shadow: var(--shadow-sm);
 }
 
 @media (max-width: 900px) {

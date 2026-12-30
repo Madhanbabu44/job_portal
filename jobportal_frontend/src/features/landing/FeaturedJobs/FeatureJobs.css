@@ -1,10 +1,6 @@
 .jobs-grid {
-  grid-template-columns: repeat(3, 1fr);
-}
-
-.jobs-more {
-  text-align: center;
-  margin-top: 2.25rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.35rem;
 }
 
 .jobs-toolbar {
@@ -12,75 +8,76 @@
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.9rem;
-  margin-bottom: 1.65rem;
+  gap: 0.85rem;
+  margin-bottom: 1.75rem;
 }
 
 .jobs-type-pills {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem;
+  gap: 0.45rem;
 }
 
 .jobs-pill {
-  padding: 0.48rem 1.05rem;
+  padding: 0.44rem 1rem;
   border-radius: 999px;
   border: 1px solid var(--line);
-  background: var(--surface);
+  background: var(--surface-glass);
+  backdrop-filter: blur(10px);
   color: var(--muted);
-  font: 600 0.88rem "Plus Jakarta Sans", sans-serif;
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 600;
   cursor: pointer;
-  transition: all 0.2s ease;
+  transition: all 0.16s ease;
 }
 
 .jobs-pill:hover {
+  color: var(--ink);
   border-color: var(--brand);
-  color: var(--brand);
 }
 
 .jobs-pill.active {
   background: var(--brand);
   border-color: var(--brand);
   color: var(--brand-ink);
-  box-shadow: 0 4px 12px color-mix(in srgb, var(--brand) 24%, transparent);
 }
 
 .jobs-active-meta {
   display: flex;
   align-items: center;
   gap: 0.75rem;
-  flex-wrap: wrap;
+  font-size: 0.88rem;
 }
 
 .jobs-clear-btn {
-  background: none;
   border: 0;
+  background: transparent;
   color: var(--brand);
   font: inherit;
   font-weight: 600;
   cursor: pointer;
   text-decoration: underline;
-  text-underline-offset: 3px;
 }
 
 .jobs-empty {
+  background: var(--surface-glass);
+  backdrop-filter: blur(12px);
+  border: 1px dashed var(--line);
+  border-radius: var(--radius-md);
+  padding: 3rem 1.5rem;
   text-align: center;
-  padding: 3rem 1.2rem;
-  background: var(--surface);
-  border: 1.5px dashed var(--line);
-  border-radius: var(--radius-lg);
   display: grid;
-  gap: 0.9rem;
   justify-items: center;
+  gap: 1rem;
 }
 
-@media (max-width: 900px) {
-  .jobs-grid {
-    grid-template-columns: 1fr 1fr;
-  }
+.jobs-more {
+  text-align: center;
+  margin-top: 2.5rem;
 }
 
-@media (max-width: 560px) {
+@media (max-width: 760px) {
   .jobs-grid {
     grid-template-columns: 1fr;
   }
