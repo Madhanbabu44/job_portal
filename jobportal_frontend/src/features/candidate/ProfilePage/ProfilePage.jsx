@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { FileText } from "lucide-react";
 import useCandidate from "../../../hooks/useCandidate";
 import Button from "../../../components/common/Button/Button";
 import FormField from "../../../components/common/FormField/FormField";
@@ -87,7 +88,7 @@ function ProfileEditor({ profile, saveProfile: onSave, uploadResume, removeResum
           <section className="c-card">
             <h3>Resume</h3>
             {draft.resume
-              ? <p className="c-resume-name">📄 {draft.resume} <button type="button" className="link-btn" disabled={resumeSaving} onClick={clearResume}>Remove</button></p>
+              ? <p className="c-resume-name"><FileText size={16} aria-hidden="true" /> {draft.resume} <button type="button" className="link-btn" disabled={resumeSaving} onClick={clearResume}>Remove</button></p>
               : <p className="muted">PDF or DOCX, up to 5 MB.</p>}
             <label className="btn btn-secondary c-upload">
               {resumeSaving ? "Uploading…" : draft.resume ? "Replace resume" : "Upload resume"}

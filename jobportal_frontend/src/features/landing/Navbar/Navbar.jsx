@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import Button from "../../../components/common/Button/Button";
 import ThemeToggle from "../../../components/common/ThemeToggle/ThemeToggle";
 import { NAV_LINKS } from "../../../api";
+import { Menu, X } from "lucide-react";
 import "./Navbar.css";
 import AOS from "aos";
 import "aos/dist/aos.css";
@@ -67,7 +68,7 @@ export default function Navbar({ onLogin, onSignup }) {
                     aria-expanded={open}
                     onClick={() => setOpen(!open)}
                 >
-                    {open ? "✕" : "☰"}
+                    {open ? <X size={20} aria-hidden="true" /> : <Menu size={20} aria-hidden="true" />}
                 </button>
 
             </div>

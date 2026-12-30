@@ -63,7 +63,9 @@
 
 .c-side-icon {
   width: 1.4rem;
-  text-align: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .c-count {

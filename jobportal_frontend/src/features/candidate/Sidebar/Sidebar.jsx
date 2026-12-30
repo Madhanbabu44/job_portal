@@ -1,16 +1,17 @@
 import { NavLink } from "react-router-dom";
+import { Bookmark, Building2, House, MessageSquare, Search, Send, UserRound, X } from "lucide-react";
 import Button from "../../../components/common/Button/Button";
 import Avatar from "../../../components/common/Avatar/Avatar";
 import "./Sidebar.css";
 
 const SIDE_LINKS = [
-    { path: "", label: "Overview", icon: "🏠", end: true },
-    { path: "jobs", label: "Find jobs", icon: "🔎" },
-    { path: "companies", label: "Companies", icon: "🏢" },
-    { path: "interviews", label: "Interviews", icon: "💬" },
-    { path: "saved", label: "Saved jobs", icon: "⭐", count: "saved" },
-    { path: "applications", label: "Applications", icon: "📨", count: "applications" },
-    { path: "profile", label: "My profile", icon: "👤" },
+    { path: "", label: "Overview", icon: House, end: true },
+    { path: "jobs", label: "Find jobs", icon: Search },
+    { path: "companies", label: "Companies", icon: Building2 },
+    { path: "interviews", label: "Interviews", icon: MessageSquare },
+    { path: "saved", label: "Saved jobs", icon: Bookmark, count: "saved" },
+    { path: "applications", label: "Applications", icon: Send, count: "applications" },
+    { path: "profile", label: "My profile", icon: UserRound },
 ];
 
 export default function Sidebar({ counts, name, photo, basePath, open, onClose, onLogout }) {
@@ -18,14 +19,14 @@ export default function Sidebar({ counts, name, photo, basePath, open, onClose, 
         <aside className={`c-sidebar ${open ? "open" : ""}`} aria-label="Main menu">
             <div className="c-side-top">
                 <span className="logo">Fresh<span>Hire</span></span>
-                <button className="c-side-close" aria-label="Close menu" onClick={onClose}>✕</button>
+                <button className="c-side-close" aria-label="Close menu" onClick={onClose}><X size={18} aria-hidden="true" /></button>
             </div>
             <nav className="c-side-nav">
-                {SIDE_LINKS.map((l) => (
-                    <NavLink key={l.path} to={l.path ? `${basePath}/${l.path}` : basePath} end={l.end} className="c-side-link">
-                        <span className="c-side-icon" aria-hidden="true">{l.icon}</span>
-                        {l.label}
-                        {l.count && counts[l.count] > 0 && <span className="c-count">{counts[l.count]}</span>}
+                {SIDE_LINKS.map(({ path, label, icon: Icon, end, count }) => (
+                    <NavLink key={path} to={path ? `${basePath}/${path}` : basePath} end={end} className="c-side-link">
+                        <span className="c-side-icon" aria-hidden="true"><Icon size={18} strokeWidth={1.8} /></span>
+                        {label}
+                        {count && counts[count] > 0 && <span className="c-count">{counts[count]}</span>}
                     </NavLink>
                 ))}
             </nav>

@@ -4,6 +4,7 @@ import Button from "../../../components/common/Button/Button";
 import JobListCard from "../JobListCard/JobListCard";
 import HrContactCard from "../HrContactCard/HrContactCard";
 import EmptyState from "../../../components/common/EmptyState/EmptyState";
+import { Check, UserPlus } from "lucide-react";
 import "./CompanyDetailsPage.css";
 import { Star } from "reicon-react"
 import { BuildingComplex } from 'lucide-react'
@@ -33,7 +34,7 @@ export default function CompanyDetailPage() {
                         <p><Star weight="Filled" color="yellow" size={16} /> {company.rating} rating</p>
                     </div>
                 </div>
-                <Button variant={following ? "secondary" : "primary"} onClick={() => ctx.toggleFollow(company)}>{following ? "Following ✓" : "+ Follow for job alerts"}</Button>
+                <Button variant={following ? "secondary" : "primary"} onClick={() => ctx.toggleFollow(company)}>{following ? <><Check size={16} aria-hidden="true" /> Following</> : <><UserPlus size={16} aria-hidden="true" /> Follow for job alerts</>}</Button>
             </section>
 
             <div className="c-co-grid">

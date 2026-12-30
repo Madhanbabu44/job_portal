@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { MessageSquare, ThumbsUp } from "lucide-react";
 import Chip from "../../../components/common/Chip/Chip";
 import Avatar from "../../../components/common/Avatar/Avatar";
 import CommentSection from "../CommentSection/CommentSection";
@@ -28,8 +29,8 @@ export default function PostCard({ post, onLike, onComment }) {
             </div>
             <div className="c-post-body">{post.body.split("\n").map((line, i) => <p key={i}>{line}</p>)}</div>
             <footer className="c-post-foot">
-                <button className="c-react" aria-pressed={post.likedByMe} onClick={() => onLike(post.id)}>👍 {post.likes}</button>
-                <button className="c-react" aria-expanded={showComments} onClick={() => setShowComments(!showComments)}>💬 {post.comments.length}</button>
+                <button className="c-react" aria-label={`${post.likedByMe ? "Unlike" : "Like"} post (${post.likes} likes)`} aria-pressed={post.likedByMe} onClick={() => onLike(post.id)}><ThumbsUp size={16} aria-hidden="true" /> {post.likes}</button>
+                <button className="c-react" aria-label={`${showComments ? "Hide" : "Show"} ${post.comments.length} comments`} aria-expanded={showComments} onClick={() => setShowComments(!showComments)}><MessageSquare size={16} aria-hidden="true" /> {post.comments.length}</button>
             </footer>
             {showComments && <CommentSection comments={post.comments} onAdd={(text) => onComment(post.id, text)} />}
         </article>

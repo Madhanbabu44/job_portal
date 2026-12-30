@@ -28,8 +28,12 @@
   border-radius: 999px;
   background: var(--brand-soft);
   color: var(--brand);
-  font-size: 1.05rem;
   flex: none;
+}
+
+.c-stat-icon svg {
+  width: 18px;
+  height: 18px;
 }
 
 .c-stat p {

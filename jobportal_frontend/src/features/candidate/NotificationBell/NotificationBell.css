@@ -93,7 +93,9 @@
 }
 
 .c-notif-icon {
-  font-size: 1.25rem;
+  display: inline-flex;
+  flex: none;
+  color: var(--brand);
 }
 
 .c-notif-item small {

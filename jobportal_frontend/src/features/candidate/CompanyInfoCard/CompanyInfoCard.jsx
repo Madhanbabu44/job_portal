@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { Check, UserPlus } from "lucide-react";
 import Button from "../../../components/common/Button/Button";
 import "./CompanyInfoCard.css";
 import { Star } from 'reicon-react'
@@ -20,7 +21,7 @@ export default function CompanyInfoCard({ company, ctx }) {
             </dl>
             <p className="muted">{company.about}</p>
             <div className="c-coinfo-actions">
-                <Button variant={following ? "secondary" : "primary"} onClick={() => ctx.toggleFollow(company)}>{following ? "Following ✓" : "+ Follow"}</Button>
+                <Button variant={following ? "secondary" : "primary"} onClick={() => ctx.toggleFollow(company)}>{following ? <><Check size={16} aria-hidden="true" /> Following</> : <><UserPlus size={16} aria-hidden="true" /> Follow</>}</Button>
                 <Link className="btn btn-ghost" to={ctx.path(`companies/${company.id}`)}>Company page</Link>
             </div>
         </section>

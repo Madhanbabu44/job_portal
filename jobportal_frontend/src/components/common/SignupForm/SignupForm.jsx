@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { PartyPopper } from "lucide-react";
 import Button from "../Button/Button";
 import FormField from "../FormField/FormField";
 import { authApi } from "../../../api";
@@ -65,7 +66,7 @@ export default function SignupForm({ onSwitch, onSuccess }) {
   if (createdAccount) {
     return (
       <div className="auth-success">
-        <span aria-hidden="true">🎉</span>
+        <span className="auth-success-icon" aria-hidden="true"><PartyPopper size={28} /></span>
         <h3>Welcome to FreshHire, {name.trim().split(" ")[0]}!</h3>
         <p className="muted">Your account has been created and saved.</p>
         {createdAccount.companyJoinCode && (

@@ -1,4 +1,5 @@
 import { useNavigate } from "react-router-dom";
+import { Code2, Send, Star, Target } from "lucide-react";
 import useCandidate from "../../../hooks/useCandidate";
 import StatCard from "../StatCard/StatCard";
 import JobListCard from "../JobListCard/JobListCard";
@@ -45,10 +46,10 @@ export default function Overview() {
       </section>
 
       <div className="c-stats">
-        <StatCard icon="📨" label="Applications" value={applications.length} />
-        <StatCard icon="🎯" label="Shortlisted / Interview" value={active} />
-        <StatCard icon="⭐" label="Saved jobs" value={ctx.savedIds.length} />
-        <StatCard icon="🧑‍💻" label="Profile strength" value={`${profilePercent(profile)}%`} />
+        <StatCard icon={<Send size={18} />} label="Applications" value={applications.length} />
+        <StatCard icon={<Target size={18} />} label="Shortlisted / Interview" value={active} />
+        <StatCard icon={<Star size={18} />} label="Saved jobs" value={ctx.savedIds.length} />
+        <StatCard icon={<Code2 size={18} />} label="Profile strength" value={`${profilePercent(profile)}%`} />
       </div>
 
       <div className="c-overview-grid">

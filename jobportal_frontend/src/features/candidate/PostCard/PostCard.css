@@ -79,6 +79,9 @@
 }
 
 .c-react {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
   padding: 0.42rem 0.95rem;
   border-radius: 999px;
   border: 1px solid var(--line);

@@ -1,9 +1,16 @@
 import { useState, useEffect, useRef } from "react";
 import { useNavigate } from "react-router-dom";
+import { Bell, Briefcase, ClipboardCheck, Info } from "lucide-react";
 import { timeAgo } from "../../../utils/time";
 import "./NotificationBell.css";
 
-const ICONS = { job: "💼", status: "📌", info: "👋" };
+const ICONS = {
+    job: Briefcase,
+    job_alert: Briefcase,
+    status: ClipboardCheck,
+    status_update: ClipboardCheck,
+    info: Info,
+};
 
 export default function NotificationBell({ items, onReadAll, onReadOne, onSimulateJob, onSimulateStatus }) {
     const [open, setOpen] = useState(false);
@@ -27,7 +34,7 @@ export default function NotificationBell({ items, onReadAll, onReadOne, onSimula
     return (
         <div className="c-bell-wrap" ref={ref}>
             <button className="c-bell" aria-label={`Notifications, ${unread} unread`} aria-expanded={open} onClick={() => setOpen(!open)}>
-                🔔
+                <Bell size={18} aria-hidden="true" />
                 {unread > 0 && <span className="c-bell-dot">{unread}</span>}
             </button>
             {open && (
@@ -38,12 +45,15 @@ export default function NotificationBell({ items, onReadAll, onReadOne, onSimula
                     </div>
                     <div className="c-notif-list">
                         {items.length === 0 && <p className="c-notif-empty muted">No notifications yet.</p>}
-                        {items.map((n) => (
-                            <button key={n.id} className={`c-notif-item ${n.read ? "" : "unread"}`} onClick={() => go(n)}>
-                                <span className="c-notif-icon" aria-hidden="true">{ICONS[n.kind] || "🔔"}</span>
-                                <span>{n.text}<small>{timeAgo(n.at)}</small></span>
-                            </button>
-                        ))}
+                        {items.map((n) => {
+                            const Icon = ICONS[n.kind] || Bell;
+                            return (
+                                <button key={n.id} className={`c-notif-item ${n.read ? "" : "unread"}`} onClick={() => go(n)}>
+                                    <span className="c-notif-icon" aria-hidden="true"><Icon size={18} /></span>
+                                    <span>{n.text}<small>{timeAgo(n.at)}</small></span>
+                                </button>
+                            );
+                        })}
                     </div>
                     <div className="c-notif-demo">
                         <span className="muted">Demo only (no backend yet): simulate alerts</span>

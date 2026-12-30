@@ -34,9 +34,16 @@
 }
 
 .c-todo li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
   padding: 0.22rem 0;
   font-size: 0.9rem;
   color: var(--muted);
+}
+
+.c-todo li svg {
+  flex: none;
 }
 
 .c-todo li.done {

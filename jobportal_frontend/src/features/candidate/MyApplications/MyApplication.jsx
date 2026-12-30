@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Inbox } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import useCandidate from "../../../hooks/useCandidate";
 import ApplicationCard from "../ApplicationCard/ApplicationCard";
@@ -76,7 +77,7 @@ export default function MyApplications() {
       </div>
 
       {shown.length === 0
-        ? <EmptyState icon="📭" title={applications.length === 0 ? "Nothing here yet" : "No matching applications"} text={applications.length === 0 ? "Applications you submit will show up here." : "Try clearing your search or switching status filter."} actionLabel={applications.length === 0 ? "Find jobs" : "Show all"} onAction={applications.length === 0 ? onBrowse : () => { setFilter("All"); setSearch(""); }} />
+        ? <EmptyState icon={<Inbox size={28} />} title={applications.length === 0 ? "Nothing here yet" : "No matching applications"} text={applications.length === 0 ? "Applications you submit will show up here." : "Try clearing your search or switching status filter."} actionLabel={applications.length === 0 ? "Find jobs" : "Show all"} onAction={applications.length === 0 ? onBrowse : () => { setFilter("All"); setSearch(""); }} />
         : <div className="c-app-list">{shown.map(({ application, job }) => <ApplicationCard key={application.jobId} application={application} job={job} onOpen={onOpen} onWithdraw={onWithdraw} onUpdateNote={updateApplicationNote} />)}</div>}
     </>
   );

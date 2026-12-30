@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { NavLink, Outlet } from "react-router-dom";
-import { LayoutDashboard, Briefcase, Building2, Users, LogOut, Megaphone } from "lucide-react";
+import { LayoutDashboard, Briefcase, Building2, Users, LogOut, Megaphone, Menu } from "lucide-react";
 import Avatar from "../../../components/common/Avatar/Avatar";
 import ThemeToggle from "../../../components/common/ThemeToggle/ThemeToggle";
 import Toast from "../../../components/common/Toast/Toast";
@@ -223,7 +223,7 @@ export default function HrLayout({ user, onLogout }) {
               aria-label="Open menu"
               onClick={() => setMenuOpen(true)}
             >
-              ☰
+              <Menu size={20} aria-hidden="true" />
             </button>
             <span className="hr-top-title">{company?.name || "Recruiter"} Workspace</span>
           </div>

@@ -1,4 +1,5 @@
 import { useNavigate } from "react-router-dom";
+import { Bookmark } from "lucide-react";
 import useCandidate from "../../../hooks/useCandidate";
 import JobListCard from "../JobListCard/JobListCard";
 import EmptyState from "../../../components/common/EmptyState/EmptyState";
@@ -18,7 +19,7 @@ export default function SavedJobs() {
                 <p className="muted">{saved.length} {saved.length === 1 ? "job" : "jobs"} saved for later.</p>
             </div>
             {saved.length === 0
-                ? <EmptyState icon="⭐" title="No saved jobs yet" text="Tap the star on any job to keep it here." actionLabel="Browse jobs" onAction={onBrowse} />
+                ? <EmptyState icon={<Bookmark size={28} />} title="No saved jobs yet" text="Tap the bookmark on any job to keep it here." actionLabel="Browse jobs" onAction={onBrowse} />
                 : <div className="c-saved-list">{saved.map((j) => <JobListCard key={j.id} job={j} ctx={ctx} />)}</div>}
         </>
     );

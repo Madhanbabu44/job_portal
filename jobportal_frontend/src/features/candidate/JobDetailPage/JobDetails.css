@@ -74,7 +74,9 @@
 }
 
 .c-skill {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
   margin: 0 0.45rem 0.45rem 0;
   padding: 0.28rem 0.78rem;
   border-radius: 999px;

@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useOutletContext } from "react-router-dom";
+import { UsersRound } from "lucide-react";
 import Button from "../../../components/common/Button/Button";
 import Chip from "../../../components/common/Chip/Chip";
 import EmptyState from "../../../components/common/EmptyState/EmptyState";
@@ -69,7 +70,7 @@ export default function HrApplicants() {
 
       {shown.length === 0 ? (
         <EmptyState
-          icon="👥"
+          icon={<UsersRound size={24} />}
           title="No applicants in this stage"
           text="Try switching the status filter above."
           actionLabel="Show all"

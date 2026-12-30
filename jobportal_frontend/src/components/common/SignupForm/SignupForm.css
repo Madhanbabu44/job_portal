@@ -1,3 +1,8 @@
+.auth-success-icon {
+  display: inline-flex;
+  color: var(--brand);
+}
+
 .role-toggle {
   display: grid;
   grid-template-columns: 1fr 1fr;

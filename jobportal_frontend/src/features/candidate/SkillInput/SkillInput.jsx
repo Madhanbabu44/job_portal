@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { X } from "lucide-react";
 import Chip from "../../../components/common/Chip/Chip";
 import "./SkillInput.css";
 
@@ -18,7 +19,7 @@ export default function SkillInput({ skills, onChange }) {
     <div className="c-skills">
       <div className="c-tags">
         {skills.map((s) => (
-          <span key={s} className="c-tag">{s}<button type="button" aria-label={`Remove ${s}`} onClick={() => onChange(skills.filter((x) => x !== s))}>✕</button></span>
+          <span key={s} className="c-tag">{s}<button type="button" aria-label={`Remove ${s}`} onClick={() => onChange(skills.filter((x) => x !== s))}><X size={14} aria-hidden="true" /></button></span>
         ))}
       </div>
       <input

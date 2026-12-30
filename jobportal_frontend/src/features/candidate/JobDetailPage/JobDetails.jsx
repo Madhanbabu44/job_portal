@@ -11,7 +11,7 @@ import useCandidate from "../../../hooks/useCandidate";
 import { getJobExtras } from "../../../api";
 import { matchScore, postedLabel } from "../../../utils/match";
 import "./JobDetails.css";
-import { SearchX } from "lucide-react";
+import { Bookmark, BookmarkCheck, Check, SearchX } from "lucide-react";
 export default function JobDetailPage() {
   const { jobId } = useParams();
   const navigate = useNavigate();
@@ -68,7 +68,7 @@ export default function JobDetailPage() {
               </div>
             </div>
             <Button variant="ghost" onClick={() => ctx.save(job.id)}>
-              {saved ? "★ Saved" : "☆ Save"}
+              {saved ? <><BookmarkCheck size={16} aria-hidden="true" /> Saved</> : <><Bookmark size={16} aria-hidden="true" /> Save</>}
             </Button>
           </header>
 
@@ -119,7 +119,7 @@ export default function JobDetailPage() {
           <div>
             {have.map((s) => (
               <span key={s} className="c-skill c-skill-have">
-                ✓ {s}
+                <Check size={14} aria-hidden="true" /> {s}
               </span>
             ))}
             {missing.map((s) => (
